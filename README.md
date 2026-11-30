@@ -244,3 +244,7 @@ Public health reports 0.7.44 at `58a09b68e9f835654ba777c13900cdf9b128c9c6`. Both
 ## Bounded evidence update · 28 November 2026
 
 Both language cards now distinguish the completed 27 November public HoubarSky test from pending family testing; describe the selected-package USB checks in a separate Factory Lab; and replace the older draft-only attachment-assessment status with the deployed Docker pilot and its two fictional-document live-model checks. Hosted AI activation, full advisor effort, customer acceptance and whole-Pi restart recovery remain separate open steps. No new technical tests or model jobs were run for this portfolio update.
+
+## Bounded evidence update · 30 November 2026
+
+Add the maintainer-merged CodeAtlas PR #16 and released 0.9.3 MCP result filtering, stable ordering before the limit and total match count to both language cards and the linked engineering note. Native PR and release were read; their reported tests were not rerun. Codex assistance and Factory sandbox regression verification remain distinct from Factory generation, independent unaided review, customer adoption and measured savings. Preserve all earlier project boundaries and manual portfolio changes.
