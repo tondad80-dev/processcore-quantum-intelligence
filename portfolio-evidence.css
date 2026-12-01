@@ -34,3 +34,50 @@
 .finding-list .priority{font:11px var(--mono);color:var(--cyan);margin:0 0 12px}
 .case-footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
 @media(max-width:760px){.interface-grid{grid-template-columns:1fr}.interface-image img{height:300px}.evidence-reading{padding-top:38px}.evidence-reading dl>div{grid-template-columns:1fr;gap:8px}.finding-list>li{padding:22px}.evidence-reading section{scroll-margin-top:194px}.evidence-note{padding:16px 20px}}
+
+.approach-map .map-row small {
+  font-size: .75rem;
+}
+
+.approach-map .map-root a {
+  display: inline-block;
+  font-size: .875rem;
+  letter-spacing: 0;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.approach-examples {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
+}
+
+.approach-examples article {
+  display: flex;
+  flex-direction: column;
+  gap: .875rem;
+  padding-top: 1.125rem;
+  border-top: 1px solid var(--line);
+}
+
+.approach-examples h3 {
+  font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+  line-height: 1.25;
+}
+
+.approach-examples .approach-related {
+  color: var(--muted);
+}
+
+.approach-examples .text-link {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: .9375rem;
+}
+
+@media (max-width: 760px) {
+  .approach-examples {
+    grid-template-columns: 1fr;
+  }
+}
