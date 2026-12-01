@@ -18,21 +18,13 @@ The v0.4 observation baseline has demonstrated functional and semantic repeatabi
 
 Prototype v0.1 remains complete and frozen as an earlier implementation milestone. It is preserved as project lineage and is not rewritten as the current runtime baseline.
 
-Post-v0.4 work has now crossed an additional implementation boundary: a persistent control-plane execution path has been created on Node00 under create-once control, verified after creation, and completed one explicitly authorized manual one-shot runtime invocation.
+Post-v0.4 work has now crossed an additional implementation boundary: a persistent control-plane execution path has been created on the test system under create-once control, verified after creation, and completed one explicitly authorized manual one-shot runtime invocation.
 
 That invocation completed with a no-effect result: observed state matched expected state, so no action was taken.
 
 The path is not continuously active or scheduled. No further runtime execution is currently authorized, and no effect authority was granted.
 
-The active development frontier has since moved into a governed **AI Factory track**. ProcessCore has an explicit Factory Job contract surface, a frozen AgriCore software-change specification, a real create-once Factory Job Instance, and preserved evidence from earlier fail-closed pre-generation reconciliation.
-
-After corrective contract and route work, one bounded Factory model invocation was performed against the governed AgriCore workload and produced one isolated software candidate. The candidate passed static AST parsing and compilation.
-
-That controlled-generation result remains the strongest fully reconciled public Factory boundary.
-
-Later technical evidence has progressed beyond the first generated candidate into further AgriCore validation/adoption work and real-data input profiling. Those later results are deliberately **not promoted into the canonical public state yet** because the newest accounting/authority continuity chain is still under reconciliation. ProcessCore treats that gap as part of the system: technical progress and public authority are separate claims.
-
-The strategic target is now explicit: **a reusable safe software factory with human authority and sealed evidence**. AgriCore is the first proof project. Reusable factory capability is not yet claimed; a distinct second Factory job remains an important reuse gate.
+One software candidate passed static parsing and compilation. That result applies to the recorded example.
 
 The current public architectural framing remains:
 
@@ -60,33 +52,7 @@ ProcessCore does not make a language model deterministic. It makes the evidence 
 - separation of technical authority from downstream human or AI interpretation;
 - stable v0.4 observation-runtime behavior with demonstrated functional repeatability;
 - bounded post-v0.4 validation of explicit separation between actual state, expected state, policy decision, authorization and effect;
-- create-once persistence plus one controlled manual no-effect invocation of the control-plane path, while keeping ongoing activation, further execution authority and effect authority separate;
-- a governed AI-software-factory control surface with explicit Factory Job contracts, a real job instance, one bounded model invocation and one isolated generated candidate;
-- an explicit strategic target of a reusable safe software factory with human authority and sealed evidence, while stronger later technical results remain below canonical public claims until their authority chain is reconciled.
-
-## AI Factory — reusable software factory target
-
-ProcessCore is testing whether the same evidence, provenance and authority discipline can govern **software generation** rather than only observed system state.
-
-The strategic target is a **reusable safe software factory with human authority and sealed evidence**. AgriCore is the first proof project.
-
-The fully reconciled public evidence currently establishes a governed Factory path through a specific software-change specification, an immutable job instance, **one bounded model invocation** and **one isolated software candidate**. Static AST parsing and compilation passed.
-
-The identity boundary remains:
-
-**SPECIFICATION IDENTITY ≠ MODEL RESPONSE IDENTITY ≠ MATERIALIZED ARTIFACT IDENTITY**
-
-and the authority boundary remains:
-
-**GENERATION ≠ EXECUTION AUTHORITY ≠ INTEGRATION ≠ ADOPTION ≠ DEPLOYMENT**
-
-Later technical evidence has advanced into additional AgriCore validation/adoption work and a real-data input profile. That evidence is useful for project work, but the newest accounting/authority chain is still being reconciled. It is therefore not used here to claim a stronger canonical public Factory state.
-
-This distinction is intentional:
-
-**TECHNICAL PROGRESS ≠ RECONCILED AUTHORITY ≠ PUBLIC CLAIM**
-
-The next architectural proof is reuse. A second distinct Factory job under the same authority model has not yet been proven, so ProcessCore does **not** currently claim a completed, autonomous, reusable or production-ready AI software factory.
+- create-once persistence plus one controlled manual no-effect invocation of the control-plane path, while keeping ongoing activation, further execution authority and effect authority separate.
 
 ## Post-v0.4 control boundary
 
@@ -124,30 +90,9 @@ Validation logic must itself be auditable: its inputs, assumptions and expected 
 
 This is an architectural conclusion from documented ProcessCore cases. It is not presented as a quotation or rule from an external standard.
 
-## AgriCore proof-project context
+## AgriCore context
 
-AgriCore remains a separate runtime and project authority. It is the first real proof project for the ProcessCore AI Factory.
-
-The public claim is deliberately narrower than the latest technical work. The reconciled public baseline proves controlled candidate generation under explicit governance. Later technical evidence has moved into additional validation/adoption work and profiling of a 500-record real-data input candidate, but those later results remain outside the canonical public state until the newest authority chain is reconciled.
-
-Current public-safe boundaries:
-
-- AgriCore remains a separate runtime and project authority;
-- Raspberry Pi / project evidence remains runtime truth where applicable;
-- ProcessCore evolution does not automatically advance AgriCore;
-- generation, validation, adoption, runtime execution and deployment remain separate authority boundaries;
-- structural completeness of input data is not presented as semantic correctness;
-- later technical PASS results are not silently converted into public authority;
-- one proof workload does not yet establish a reusable Factory across distinct jobs.
-
-AgriCore does **not** currently prove:
-
-- universal portability;
-- external interoperability;
-- reusable end-to-end software-factory capability;
-- production readiness;
-- autonomous remediation;
-- hallucination elimination.
+AgriCore has its own acceptance records. The software candidate’s static checks establish the result for that candidate.
 
 ## Project boundaries
 
@@ -187,9 +132,7 @@ ProcessCore is not:
 - a production-ready autonomous system;
 - live autonomous remediation;
 - proof that a persisted execution path is continuously active, generally runtime-ready, authorized for further execution or permitted to produce effects;
-- a completed, autonomous, reusable or production-ready AI software factory;
 - a claim that the current reconciled public candidate alone proves executed, integrated or adopted software;
-- proof that one AgriCore workload generalizes to a second distinct Factory job;
 - a declared v0.5 release.
 
 ## Research lineage

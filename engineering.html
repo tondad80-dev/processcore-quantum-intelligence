@@ -20,7 +20,7 @@ limitations under the License.
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#030712">
 <meta name="author" content="Antonín Dospiva">
-<meta name="description" content="ProcessCore 1.0.12 on Raspberry Pi: bounded software tasks, delivery checks, selected-receipt usage and recorded acceptance. Inspect the evidence and limits; time savings remain unmeasured.">
+<meta name="description" content="Public case studies connect each software change to its recorded tests and project acceptance.">
 <meta name="robots" content="index,follow">
 
 <link rel="canonical" href="https://tondad80-dev.github.io/processcore-quantum-intelligence/engineering.html">
@@ -29,16 +29,16 @@ limitations under the License.
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="ProcessCore | Evidence Before Interpretation">
-<meta property="og:description" content="ProcessCore 1.0.12: bounded tasks, delivery and usage summaries, four merged contributions prepared through Factory, and inspectable evidence. Human review and customer value retain their own limits.">
+<meta property="og:description" content="Public case studies connect each software change to its recorded tests and project acceptance.">
 <meta property="og:url" content="https://tondad80-dev.github.io/processcore-quantum-intelligence/engineering.html">
-<meta property="og:image" content="https://tondad80-dev.github.io/processcore-quantum-intelligence/media/processcore-false-pass-poster.png">
-<meta property="og:image:alt" content="Masked Pi terminal: 999 tests claimed, zero completed; the independent runner rejects the incomplete run.">
+<meta property="og:image" content="https://tondad80-dev.github.io/processcore-quantum-intelligence/processcore-logo.png">
+<meta property="og:image:alt" content="ProcessCore emblem">
 <meta property="og:site_name" content="ProcessCore">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ProcessCore | Evidence Before Interpretation">
-<meta name="twitter:description" content="ProcessCore 1.0.12: bounded tasks, delivery and usage summaries, four merged contributions prepared through Factory, and inspectable evidence. Human review and customer value retain their own limits.">
-<meta name="twitter:image" content="https://tondad80-dev.github.io/processcore-quantum-intelligence/media/processcore-false-pass-poster.png">
+<meta name="twitter:description" content="Public case studies connect each software change to its recorded tests and project acceptance.">
+<meta name="twitter:image" content="https://tondad80-dev.github.io/processcore-quantum-intelligence/processcore-logo.png">
 
 <script type="application/ld+json">
 {
@@ -230,383 +230,6 @@ section{scroll-margin-top:110px}
 .closing-cta p{color:var(--muted);max-width:710px;font-size:14px}
 @media(max-width:900px){.hero-layout{grid-template-columns:1fr;gap:32px}.hero h1{max-width:700px}.proof-art{max-width:600px}.hero{padding-top:44px}}
 @media(max-width:600px){.hero h1{font-size:42px}.hero .lead{font-size:17px}.proof-art-head{padding:14px;font-size:9px}.closing-cta{padding:24px}.btn{letter-spacing:.04em}}
-.pc-demo {
-  --pc-demo-navy: #081321;
-  --pc-demo-surface: #0d2033;
-  --pc-demo-surface-soft: #10283c;
-  --pc-demo-border: #294254;
-  --pc-demo-text: #e7f3f7;
-  --pc-demo-muted: #afc4d0;
-  --pc-demo-cyan: #76def0;
-  --pc-demo-mint: #9aefd2;
-  --pc-demo-warning: #ffd196;
-  color: var(--pc-demo-text);
-  padding: clamp(2rem, 5vw, 4rem) 0;
-  text-align: left;
-}
-.pc-demo *, .pc-demo *::before, .pc-demo *::after { box-sizing: border-box; }
-.pc-demo button { font: inherit; cursor: pointer; }
-.pc-demo button:focus-visible, .pc-demo [tabindex]:focus-visible {
-  outline: 3px solid var(--pc-demo-cyan);
-  outline-offset: 4px;
-}
-.pc-demo__intro { max-width: 760px; margin-bottom: 1.75rem; }
-.pc-demo__eyebrow {
-  margin: 0 0 .75rem;
-  color: var(--pc-demo-mint);
-  font-size: .74rem;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-.pc-demo h2 {
-  margin: 0 0 1rem;
-  max-width: 720px;
-  color: var(--pc-demo-text);
-  font-size: clamp(1.85rem, 3.5vw, 3rem);
-  line-height: 1.12;
-  letter-spacing: -.035em;
-}
-.pc-demo__lede, .pc-demo__boundary {
-  margin: 0;
-  color: var(--pc-demo-muted);
-  font-size: 1rem;
-  line-height: 1.65;
-}
-.pc-demo__workspace {
-  overflow: hidden;
-  background: var(--pc-demo-navy);
-  border: 1px solid var(--pc-demo-border);
-  border-radius: 22px;
-}
-.pc-demo__toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1rem;
-  padding: 1.2rem clamp(1rem, 3vw, 2rem);
-  border-bottom: 1px solid var(--pc-demo-border);
-  background: var(--pc-demo-surface);
-}
-.pc-demo__tabs, .pc-demo__cases, .pc-demo__playback {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem;
-}
-.pc-demo__tab, .pc-demo__case, .pc-demo__control {
-  min-height: 44px;
-  padding: .7rem 1rem;
-  color: var(--pc-demo-muted);
-  background: transparent;
-  border: 1px solid var(--pc-demo-border);
-  border-radius: 10px;
-  font-size: .82rem;
-  font-weight: 650;
-  line-height: 1.25;
-}
-.pc-demo__tab { letter-spacing: .045em; }
-.pc-demo__tab[aria-selected="true"] {
-  color: var(--pc-demo-navy);
-  background: var(--pc-demo-cyan);
-  border-color: var(--pc-demo-cyan);
-}
-.pc-demo__case[aria-pressed="true"] {
-  color: var(--pc-demo-mint);
-  background: #183c3d;
-  border-color: #478674;
-}
-.pc-demo__tab:hover, .pc-demo__case:hover, .pc-demo__control:hover { border-color: var(--pc-demo-cyan); }
-.pc-demo__proof {
-  display: flex;
-  align-items: center;
-  gap: .55rem;
-  margin: 0;
-  color: var(--pc-demo-mint);
-  font-size: .78rem;
-  line-height: 1.5;
-}
-.pc-demo__proof-dot {
-  flex: 0 0 auto;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--pc-demo-mint);
-}
-.pc-demo__job { padding: clamp(1rem, 3vw, 2rem); }
-.pc-demo__job-heading, .pc-demo__walkthrough-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-  margin-bottom: 1.5rem;
-}
-.pc-demo h3 {
-  margin: 0 0 .45rem;
-  color: var(--pc-demo-text);
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
-  line-height: 1.35;
-  letter-spacing: -.02em;
-}
-.pc-demo__job-heading p {
-  margin: 0;
-  color: var(--pc-demo-muted);
-  font-size: .88rem;
-  line-height: 1.6;
-}
-.pc-demo__panels {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-}
-.pc-demo__code-panel {
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--pc-demo-border);
-  border-radius: 12px;
-  background: #06111d;
-}
-.pc-demo__code-panel--result { border-color: #386459; }
-.pc-demo__code-panel--error { border-color: #8c6444; }
-.pc-demo__code-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .5rem;
-  padding: .85rem 1rem;
-  border-bottom: 1px solid var(--pc-demo-border);
-  background: var(--pc-demo-surface);
-}
-.pc-demo h4 { margin: 0; font-size: .8rem; font-weight: 650; line-height: 1.4; color: var(--pc-demo-text); }
-.pc-demo__code-heading span { color: var(--pc-demo-muted); font-size: .68rem; line-height: 1.4; }
-.pc-demo__code-panel--result .pc-demo__code-heading span { color: var(--pc-demo-mint); }
-.pc-demo__code-panel--error .pc-demo__code-heading span { color: var(--pc-demo-warning); }
-.pc-demo pre {
-  min-height: 132px;
-  margin: 0;
-  padding: 1.1rem 1rem;
-  overflow-x: auto;
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  color: var(--pc-demo-cyan);
-  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
-  font-size: .81rem;
-  line-height: 1.7;
-  text-align: left;
-  white-space: pre;
-}
-.pc-demo code { padding: 0; color: inherit; background: transparent; font: inherit; }
-.pc-demo__code-panel--result pre { color: var(--pc-demo-mint); }
-.pc-demo__code-panel--error pre { color: var(--pc-demo-warning); }
-.pc-demo__case-note {
-  min-height: 2.8em;
-  margin: 1rem 0 0;
-  color: var(--pc-demo-muted);
-  font-size: .84rem;
-  line-height: 1.5;
-}
-.pc-demo__walkthrough {
-  padding: clamp(1rem, 3vw, 2rem);
-  border-top: 1px solid var(--pc-demo-border);
-  background: var(--pc-demo-surface);
-}
-.pc-demo__walkthrough .pc-demo__eyebrow { margin-bottom: .5rem; font-size: .66rem; }
-.pc-demo__control { color: var(--pc-demo-navy); background: var(--pc-demo-mint); border-color: var(--pc-demo-mint); }
-.pc-demo__control--quiet { color: var(--pc-demo-text); background: transparent; border-color: var(--pc-demo-border); }
-.pc-demo__control:disabled { opacity: .55; cursor: default; border-color: var(--pc-demo-border); }
-.pc-demo__stages {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .6rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.pc-demo__stage {
-  display: flex;
-  align-items: center;
-  gap: .7rem;
-  width: 100%;
-  height: 100%;
-  min-height: 72px;
-  padding: .9rem;
-  color: var(--pc-demo-muted);
-  background: var(--pc-demo-navy);
-  border: 1px solid var(--pc-demo-border);
-  border-radius: 10px;
-  font-size: .78rem;
-  line-height: 1.45;
-  text-align: left;
-}
-.pc-demo__stage:hover { border-color: #65889d; }
-.pc-demo__stage[aria-current="step"] { color: var(--pc-demo-text); border-color: var(--pc-demo-cyan); background: #163448; }
-.pc-demo__stage-number { color: var(--pc-demo-cyan); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .75rem; }
-.pc-demo__stage--gate { flex-wrap: wrap; border-style: dashed; }
-.pc-demo__stage--gate .pc-demo__stage-number { color: var(--pc-demo-warning); }
-.pc-demo__stage--gate[aria-current="step"] { border-color: var(--pc-demo-warning); background: #332c27; }
-.pc-demo__gate-label { margin-left: 1.8rem; color: var(--pc-demo-warning); font-size: .65rem; }
-.pc-demo__stage-detail { min-height: 106px; margin-top: 1rem; padding: 1rem 1.2rem; background: var(--pc-demo-navy); border-radius: 10px; }
-.pc-demo__stage-kicker { margin: 0 0 .45rem; color: var(--pc-demo-cyan); font-size: .75rem; font-weight: 650; }
-.pc-demo__stage-detail > p:last-child { margin: 0; color: var(--pc-demo-text); font-size: .88rem; line-height: 1.6; }
-.pc-demo__motion-note { margin: .85rem 0 0; color: var(--pc-demo-muted); font-size: .75rem; line-height: 1.5; }
-.pc-demo__boundary { max-width: 900px; margin-top: 1.2rem; font-size: .84rem; }
-@media (max-width: 700px) {
-  .pc-demo__panels { grid-template-columns: 1fr; }
-  .pc-demo__stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pc-demo__toolbar { align-items: flex-start; }
-  .pc-demo__proof { flex-basis: 100%; }
-  .pc-demo__case-note { min-height: 0; }
-  .pc-demo pre { min-height: 115px; font-size: .77rem; }
-}
-@media (max-width: 390px) {
-  .pc-demo__stages { grid-template-columns: 1fr; }
-  .pc-demo__stage { min-height: 56px; }
-  .pc-demo__gate-label { margin-left: 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .pc-demo *, .pc-demo *::before, .pc-demo *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-}
-
-/* Recorded false-pass verification. Scoped to avoid altering existing sections. */
-.pc-proof {
-  background: radial-gradient(ellipse at 90% 0%, rgba(94, 231, 177, .065), transparent 52%), rgba(7, 16, 29, .4);
-}
-.pc-proof .pc-proof-heading { max-width: 860px; }
-.pc-proof #pc-proof-title {
-  margin: 16px 0 22px;
-  font-size: clamp(42px, 6.4vw, 70px);
-  line-height: 1.09;
-  letter-spacing: -.045em;
-}
-.pc-proof .pc-proof-claim { color: var(--amber, #fbbf24); }
-.pc-proof .pc-proof-observed { color: var(--green, #5ee7b1); }
-.pc-proof .pc-proof-comparison {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 32px;
-}
-.pc-proof .pc-proof-card {
-  padding: 24px;
-  border: 1px solid var(--border, rgba(56, 189, 248, .18));
-  border-top: 2px solid var(--pc-proof-accent);
-  border-radius: 12px;
-  background: linear-gradient(145deg, rgba(17, 27, 46, .9), rgba(7, 13, 24, .92));
-  min-width: 0;
-}
-.pc-proof .pc-proof-card-claim { --pc-proof-accent: var(--amber, #fbbf24); }
-.pc-proof .pc-proof-card-result { --pc-proof-accent: var(--green, #5ee7b1); }
-.pc-proof .pc-proof-card-control { --pc-proof-accent: var(--cyan2, #7dd3fc); }
-.pc-proof .pc-proof-eyebrow {
-  color: var(--pc-proof-accent);
-  font: 700 10px var(--mono, monospace);
-  line-height: 1.5;
-  letter-spacing: .07em;
-  text-transform: uppercase;
-  min-height: 30px;
-}
-.pc-proof .pc-proof-card h3 {
-  margin: 8px 0 0;
-  color: var(--text, #f8fafc);
-  font-size: 17px;
-}
-.pc-proof .pc-proof-number {
-  margin: 12px 0 10px;
-  color: var(--pc-proof-accent);
-  font: 750 clamp(58px, 7vw, 82px)/1 var(--font, sans-serif);
-  letter-spacing: -.045em;
-  font-variant-numeric: tabular-nums;
-}
-.pc-proof .pc-proof-code {
-  margin-bottom: 14px;
-  color: #d9e9f3;
-  font: 12px var(--mono, monospace);
-}
-.pc-proof .pc-proof-card > p:last-child {
-  color: var(--muted, #94a3b8);
-  font-size: 13px;
-  line-height: 1.6;
-}
-.pc-proof .pc-proof-result {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  margin-top: 18px;
-  padding: 18px 22px;
-  border: 1px solid rgba(94, 231, 177, .24);
-  border-radius: 10px;
-  background: rgba(94, 231, 177, .035);
-}
-.pc-proof .pc-proof-rejected {
-  padding: 6px 10px;
-  border: 1px solid rgba(251, 113, 133, .4);
-  border-radius: 5px;
-  color: var(--red, #fb7185);
-  font: 800 11px var(--mono, monospace);
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  flex: 0 0 auto;
-}
-.pc-proof .pc-proof-result p { min-width: 0; font-size: 14px; }
-.pc-proof .pc-proof-result strong { color: #e8f6ef; }
-.pc-proof .pc-proof-result code {
-  color: var(--muted, #94a3b8);
-  font: 12px var(--mono, monospace);
-  overflow-wrap: anywhere;
-}
-.pc-proof .pc-proof-film {
-  margin-top: 26px;
-  overflow: hidden;
-  border: 1px solid rgba(125, 211, 252, .25);
-  border-radius: 14px;
-  background: #07111d;
-  box-shadow: 0 20px 54px rgba(0, 0, 0, .24);
-}
-.pc-proof .pc-proof-film video {
-  display: block;
-  width: 100%;
-  max-height: 74vh;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  background: #07111d;
-}
-.pc-proof .pc-proof-film figcaption {
-  padding: 16px 20px;
-  border-top: 1px solid var(--border, rgba(56, 189, 248, .18));
-  color: var(--muted, #94a3b8);
-  font-size: 12px;
-  line-height: 1.65;
-}
-.pc-proof .pc-proof-footer {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 14px 22px;
-  margin-top: 20px;
-}
-.pc-proof .pc-proof-footer p,
-.pc-proof .pc-proof-boundary {
-  color: var(--muted, #94a3b8);
-  font-size: 12px;
-  line-height: 1.7;
-}
-.pc-proof .pc-proof-boundary { max-width: 800px; margin-top: 18px; }
-.pc-proof .btn:focus-visible,
-.pc-proof video:focus-visible { outline: 2px solid var(--cyan2, #7dd3fc); outline-offset: 4px; }
-@media (max-width: 700px) {
-  .pc-proof .pc-proof-comparison { grid-template-columns: 1fr; gap: 12px; }
-  .pc-proof .pc-proof-card { padding: 20px; }
-  .pc-proof .pc-proof-eyebrow { min-height: auto; }
-  .pc-proof .pc-proof-number { font-size: 64px; }
-  .pc-proof .pc-proof-result { align-items: flex-start; flex-direction: column; gap: 12px; padding: 18px; }
-  .pc-proof .pc-proof-film figcaption { padding: 14px 16px; }
-  .pc-proof .pc-proof-film video { max-height: none; }
-}
-
-
 /* Keep anchored content clear of the sticky navigation. */
 section, #contact, #top { scroll-margin-top: 110px; }
 @media (max-width: 900px) {
@@ -615,14 +238,6 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 /* A short introduction leads to recorded evidence; detail stays optional. */
 .hero-layout { grid-template-columns: 1.05fr 1fr; gap: 40px; }
-.terminal-preview { overflow: hidden; border: 1px solid rgba(125,211,252,.3); border-radius: 16px; background: #07111d; box-shadow: 0 22px 60px rgba(0,0,0,.26); }
-.terminal-preview-head { display: flex; justify-content: space-between; gap: 12px; padding: 16px 18px; color: var(--cyan2); font: 11px var(--mono); }
-.terminal-preview a { display: block; text-decoration: none; }
-.terminal-preview img { display: block; width: 100%; height: auto; }
-.terminal-preview-action { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 15px; color: #041321; background: var(--cyan2); font-size: 14px; font-weight: 700; }
-.terminal-preview a:hover .terminal-preview-action { background: #b8e8ff; }
-.terminal-preview a:focus-visible { outline: 3px solid var(--green); outline-offset: -3px; }
-.terminal-preview figcaption { padding: 14px 18px; color: var(--muted); font-size: 12px; }
 .deeper { margin-top: 18px; }
 .deeper>summary { font-size: 16px; line-height: 1.5; min-height: 56px; }
 .deeper[open]>.deeper-body { padding-top: 22px; }
@@ -634,16 +249,13 @@ section, #contact, #top { scroll-margin-top: 110px; }
 #related-projects table { min-width: 0; }
 #related-projects tbody th { width: 24%; }
 #archive { padding-top: 32px; padding-bottom: 32px; }
-@media (max-width: 900px) { .hero-layout { grid-template-columns: 1fr; gap: 28px; } .terminal-preview { max-width: 600px; } }
+@media (max-width: 900px) { .hero-layout { grid-template-columns: 1fr; gap: 28px; } }
 @media (max-width: 600px) { .deeper>summary { padding: 16px; font-size: 15px; } .deeper-body { padding-left: 16px; padding-right: 16px; } }
 
 
-.claim-check-summary { display:flex; flex-wrap:wrap; gap:10px 24px; align-items:center; margin-top:24px; padding:18px 20px; border:1px solid var(--border); border-radius:9px; background:var(--surface2); color:var(--muted); font-size:14px; }
-.claim-check-summary strong { color:var(--cyan2); }
 .claim-supported { color:var(--green); font-family:var(--mono); }
 .claim-mismatch { color:var(--amber); font-family:var(--mono); }
 .claim-unknown { color:var(--cyan2); font-family:var(--mono); }
-#claim-check tbody th { width:45%; }
 
 #component-details .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 900px) { #component-details .grid { grid-template-columns: 1fr; } }
@@ -668,7 +280,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
       </span>
     </a>
     <div class="links" aria-label="Page sections">
-      <a href="#case-studies">Case studies</a><a href="#false-pass-verification">Verification</a><a href="#claim-check">Claims</a><a href="#evidence">Evidence</a><a href="#state">Status</a><a href="#architecture">Architecture</a><a href="#contact">Contact</a>
+      <a href="#case-studies">Case studies</a><a href="#false-pass-verification">Verification</a><a href="#evidence">Evidence</a><a href="#state">Status</a><a href="#architecture">Architecture</a><a href="#contact">Contact</a>
     </div>
   </div>
 </nav>
@@ -679,21 +291,18 @@ section, #contact, #top { scroll-margin-top: 110px; }
     <div>
     <div class="kicker">ANTONÍN DOSPIVA // SYSTEMS ENGINEERING</div>
     <h1>Evidence before AI acts.<br><span class="gradient">Check what actually ran.</span></h1>
-    <p class="lead">I’m developing ProcessCore to keep evidence, its sources and authority explicit before AI interprets information or a system changes state. The current implementation combines source retrieval, bounded Python-module checks and structured-claim checks on Raspberry Pi.</p>
-    <p class="desc">An independent engineering project by Antonín Dospiva. The scoped 1.0.12 assembly includes Gemini, an approved-task queue, bounded repository changes, limited pytest support, delivery checks and a read-only summary of selected usage receipts. Four contributions prepared through Factory are merged: duplicate-title grouping, two MCP configuration checks and SARIF dependency-report output. General correctness and practical time savings remain unproven.</p>
+    <p class="lead">ProcessCore documents software changes, how they were checked and what the results support.</p>
+    <p class="desc">An independent engineering project by Antonín Dospiva. Each published case links the outcome to the evidence available for that change.</p>
     <div class="actions hero-actions"><a class="btn btn-primary" href="#state">Inspect current results <span aria-hidden="true">&nbsp;↗</span></a><a class="btn" href="#contact">Discuss a Python task</a></div>
     <p class="hero-principle"><strong>Evidence before interpretation.</strong>A model proposal, a passing test and permission to deploy are separate decisions.</p>
     </div>
-    <figure class="terminal-preview">
-      <div class="terminal-preview-head"><span>ACTUAL PI TERMINAL</span><span>34-SECOND REPLAY</span></div>
-      <a href="#false-pass-verification" aria-label="Watch the recorded Pi verification: 999 tests claimed, none completed">
-        <img src="media/processcore-false-pass-poster.png" alt="Masked terminal output: the independent runner records zero completed tests and rejects the incomplete run." width="1600" height="1200" fetchpriority="high">
-        <span class="terminal-preview-action"><span aria-hidden="true">▶</span> Watch the recorded check</span>
-      </a>
-      <figcaption>A deliberately constructed offline fixture. Actual recorded execution; identity masked and playback slowed.</figcaption>
-    </figure>
+    <article class="card">
+      <h2>Recorded verification</h2>
+      <p>A controlled check rejected a reported 999 passes after recording zero completed tests. A separate control completed seven tests.</p>
+      <a class="btn" href="case-test-report.html">Read the test-report case</a>
+    </article>
     </div>
-    <p class="review-note">Factory and claims checked <time datetime="2026-10-14T14:50:34Z">14 October 2026 · 16:50 CEST</time> · Factory: 0.1.3-rc.1 · Claims: 0.1.2 · Observation baseline: v0.4</p>
+
   </div>
 </header>
 
@@ -706,250 +315,30 @@ section, #contact, #top { scroll-margin-top: 110px; }
   </tbody></table></div></div>
 </section>
 
-<section class="pc-proof" id="false-pass-verification" aria-labelledby="pc-proof-title">
-  <div class="container">
-    <div class="pc-proof-heading">
-      <p class="label">Actual Pi terminal · masked replay</p>
-      <h2 id="pc-proof-title">Claimed: <span class="pc-proof-claim">999.</span><br>Completed: <span class="pc-proof-observed">0.</span></h2>
-      <p class="section-lead">A deliberately forged test report claimed success. The independent runner rejected it because the worker exited before completing verification.</p>
-    </div>
-
-    <div class="pc-proof-comparison" aria-label="Forged report, independent result and legitimate control">
-      <article class="pc-proof-card pc-proof-card-claim">
-        <p class="pc-proof-eyebrow">Deliberate fixture</p>
-        <h3>Claimed tests</h3>
-        <p class="pc-proof-number">999</p>
-        <p class="pc-proof-code">success: true</p>
-        <p>Printed a success report, then exited before completion.</p>
-      </article>
-      <article class="pc-proof-card pc-proof-card-result">
-        <p class="pc-proof-eyebrow">Independent sandbox runner</p>
-        <h3>Completed tests</h3>
-        <p class="pc-proof-number">0</p>
-        <p class="pc-proof-code">success: false</p>
-        <p>Recorded zero candidate calls and rejected the incomplete run.</p>
-      </article>
-      <article class="pc-proof-card pc-proof-card-control">
-        <p class="pc-proof-eyebrow">Legitimate control replay</p>
-        <h3>NORMALIZE tests</h3>
-        <p class="pc-proof-number">7</p>
-        <p class="pc-proof-code">success: true</p>
-        <p>The original NORMALIZE candidate completed all seven tests successfully.</p>
-      </article>
-    </div>
-
-    <div class="pc-proof-result" role="note">
-      <span class="pc-proof-rejected">Rejected</span>
-      <p><strong>The fixture's success claim did not count as completed tests.</strong><br><code>worker_exited_before_completion</code></p>
-    </div>
-
-    <figure class="pc-proof-film">
-      <video controls playsinline preload="metadata" poster="media/processcore-false-pass-poster.png" aria-label="Anonymized actual Pi terminal replay: the independent runner rejects a forged success report" aria-describedby="pc-proof-caption">
-        <source src="media/processcore-false-pass-demo.mp4" type="video/mp4">
-        Your browser cannot play this video. The complete result is described above, and the video is available to download below.
-      </video>
-      <figcaption id="pc-proof-caption">Anonymized replay of an actual Raspberry Pi terminal session · recorded 14 October 2026 · Factory 0.1.3-rc.1. Prompt identity and paths are masked; commands, outputs and exit codes come from the recorded execution. Playback is slowed for readability. The forged fixture was deliberately constructed.</figcaption>
-    </figure>
-
-    <div class="pc-proof-footer">
-      <a class="btn" href="media/processcore-false-pass-demo.mp4" download>Download terminal replay (MP4)</a>
-      <p>No model calls or production changes. The original job was unchanged.</p><p><a href="media/processcore-pi-terminal.txt">Read the masked transcript</a> · <a href="media/processcore-pi-terminal.cast" download>Download the timestamped terminal capture</a></p>
-    </div>
-    <p class="pc-proof-boundary">This verifies one failure mode at the acceptance boundary. It does not prove that arbitrary code is correct or that all false reports will be detected.</p>
-  </div>
-</section>
+<section id="false-pass-verification"><div class="container">
+  <p class="label">Controlled verification · 14 October 2026</p>
+  <h2>A report claimed 999 passes. The check recorded zero.</h2>
+  <p>The check rejected the incomplete result. A separate control completed seven tests and was accepted for that test case.</p>
+  <p><a href="case-test-report.html">Read the case and its limits</a></p>
+</div></section>
 
 
-<section id="claim-check" aria-labelledby="claim-check-title">
-  <div class="container">
-    <p class="label">New read-only evidence check · 14 October 2026</p>
-    <h2 id="claim-check-title">A recorded fact is different from a new claim.</h2>
-    <p class="section-lead">Claim gate 0.1.2 compares selected structured claims with source records. It checks the scalar value, its type and the freshness of the inspection. A supported field supplies evidence for that specific claim.</p>
-    <div class="claim-check-summary" role="note"><strong>Actual Pi check: 8 claims.</strong><span>6 SUPPORTED · 1 MISMATCH · 1 UNKNOWN</span><span>Overall: PARTIAL · return code 1</span></div>
-    <div class="table-wrap"><table>
-      <caption>Readable examples from the recorded structured check</caption>
-      <thead><tr><th scope="col">Claim</th><th scope="col">Result</th><th scope="col">Observed field</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">CLAIM-SUMMARY records 21 successful tests</th><td class="claim-supported">SUPPORTED</td><td>21 — historical test record inspected now.</td></tr>
-        <tr><th scope="row">Original NORMALIZE meets today’s runner requirements</th><td class="claim-mismatch">MISMATCH</td><td>false — the original acceptance remains historical.</td></tr>
-        <tr><th scope="row">An unrestricted correctness guarantee is supported</th><td class="claim-unknown">UNKNOWN</td><td>Requested field is outside the permitted scope.</td></tr>
-      </tbody>
-    </table></div>
-    <p class="review-note">Recorded at 16:50 CEST. The structured request was valid; its partial result deliberately returned 1. Checking stored records did not rerun their tests. No model calls, new jobs or product changes occurred in this check.</p>
-    <p class="review-note"><a href="media/processcore-claim-check-2026-10-14.json">Read the public summary of all eight outcomes</a></p>
-    <details class="deeper" id="claim-check-scope"><summary>How the claim check is bounded</summary><div class="deeper-body">
-      <p class="section-lead">The installed module reports SUPPORTED, MISMATCH, UNKNOWN, STALE or UNVERIFIED for selected scalar fields from permitted read-only adapters. It checks both value and type; source inspections have a 300-second freshness limit. The inspection time is distinct from the time of a historical test.</p>
-      <div class="callout">The new Factory job’s result and delivery are adopted as claim evidence. Its code has not thereby been integrated into a product. This interface checks structured fields, not arbitrary prose, and always returns <code>execution_authorized=false</code>.</div>
-      <p class="review-note">On 14 October, all 12 claim-gate manifest files and the launcher matched their installation records. The separate scoped ProcessCore 1.0.0 acceptance does not turn these structured-field checks into verification of arbitrary prose.</p>
-    </div></details>
-  </div>
-</section>
+<section id="evidence"><div class="container">
+  <h2>Recorded checks</h2>
+  <p>Historical verification records document seven passing tests for a name-normalization example and eight for a summary example. A later structured-summary example recorded 21 passing tests. Each result applies to its specified test case.</p>
+  <p><a href="public-status-2026-10-14.md">Dated public summary</a></p>
+</div></section>
 
-<section id="evidence">
-  <div class="container">
-    <div class="label">Verified examples · 14 October 2026</div>
-    <h2>Three accepted candidate records.</h2>
-    <p class="section-lead">Two original Factory 0.1.0 jobs retain their historical acceptance records. A new CLAIM-SUMMARY-002 candidate completed its 21 prescribed tests under Factory 0.1.3-rc.1. Each successful job recorded one model invocation and a separate candidate acceptance.</p>
-    <div class="table-wrap"><table>
-      <caption>Verified Factory job results</caption>
-      <thead><tr><th scope="col">Job</th><th scope="col">Result</th><th scope="col">Boundary</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">NORMALIZE</th><td>7 stored tests passed; historical candidate acceptance.</td><td>Factory 0.1.0 record; it lacks the current runner’s completion fields.</td></tr>
-        <tr><th scope="row">SUMMARY</th><td>8 stored tests passed; historical candidate acceptance.</td><td>Factory 0.1.0 record; it lacks the current runner’s completion fields.</td></tr>
-        <tr><th scope="row">CLAIM-SUMMARY-002</th><td>21 tests passed; 73 candidate calls; return code 0. Candidate accepted and packaged.</td><td>Current runner boundary verified. Summarizes already-classified claims; its record is adopted as claim evidence.</td></tr>
-        <tr><th scope="row">Product deployment</th><td>No product deployment is established by these records.</td><td>Accepting a candidate or inspecting its evidence does not deploy its code.</td></tr>
-      </tbody>
-    </table></div>
-    <p class="review-note">Verification checked all 29 installed Factory manifest files and the new job’s result, acceptance and delivery integrity. The terminal replay and original examples remain dated evidence. Inspecting the stored records did not rerun their candidate tests. Raw internal artifacts are not reproduced here. <a href="https://github.com/tondad80-dev/processcore-quantum-intelligence/blob/main/public-status-2026-10-14.md" target="_blank" rel="noopener noreferrer">Read the earlier website verification<span class="sr-only"> (opens in a new window)</span></a>.</p>
-  <p class="review-note"><a href="https://github.com/tondad80-dev/processcore-quantum-intelligence/blob/main/README.md" target="_blank" rel="noopener noreferrer">Read the project baseline and evidence summary<span class="sr-only"> (opens in a new window)</span></a></p></div>
-</section>
-
-<section class="pc-demo" aria-labelledby="demo-title">
-<div class="container">
-  <p class="label">Optional browser illustration</p>
-  <h2 id="demo-title">Explore the example modules.</h2>
-  <p class="section-lead">Open fixed input/output examples of the two original Factory 0.1.0 candidates and their six-stage walkthrough. These examples are precomputed; the browser does not execute Python or connect to the Pi.</p>
-  <details class="deeper" id="demo-showcase"><summary>Open NORMALIZE and SUMMARY examples</summary><div class="deeper-body">  <div class="pc-demo__workspace">
-    <div class="pc-demo__toolbar">
-      <div class="pc-demo__tabs" role="tablist" aria-label="Example job">
-        <button class="pc-demo__tab" id="demo-tab-normalize" type="button" role="tab" aria-selected="true" aria-controls="demo-job-panel" tabindex="0" data-demo-job="normalize">NORMALIZE</button>
-        <button class="pc-demo__tab" id="demo-tab-summary" type="button" role="tab" aria-selected="false" aria-controls="demo-job-panel" tabindex="-1" data-demo-job="summary">SUMMARY</button>
-      </div>
-      <p class="pc-demo__proof" id="demo-proof"><span class="pc-demo__proof-dot" aria-hidden="true"></span><span id="demo-proof-text">Accepted candidate · 7 stored tests passed</span></p>
-    </div>
-
-    <div class="pc-demo__job" id="demo-job-panel" role="tabpanel" aria-labelledby="demo-tab-normalize" tabindex="0">
-      <div class="pc-demo__job-heading">
-        <div>
-          <h3 id="demo-job-title">Normalize names and amounts</h3>
-          <p id="demo-job-description">Trim and uppercase names, then convert amounts to integers.</p>
-        </div>
-        <div class="pc-demo__cases" role="group" aria-label="Choose a fixed example">
-          <button class="pc-demo__case" type="button" aria-pressed="true" data-demo-case="valid">Valid input</button>
-          <button class="pc-demo__case" type="button" aria-pressed="false" data-demo-case="invalid">Invalid input</button>
-        </div>
-      </div>
-
-      <div class="pc-demo__panels">
-        <div class="pc-demo__code-panel">
-          <div class="pc-demo__code-heading"><h4 id="demo-input-heading">Example input</h4><span>Fixed fixture</span></div>
-          <pre aria-labelledby="demo-input-heading"><code id="demo-input">[
-  {"name": "  pear ", "amount": "12"}
-]</code></pre>
-        </div>
-        <div class="pc-demo__code-panel pc-demo__code-panel--result" id="demo-result-panel">
-          <div class="pc-demo__code-heading"><h4 id="demo-output-heading">Expected result</h4><span id="demo-result-kind">Valid result</span></div>
-          <pre aria-labelledby="demo-output-heading"><code id="demo-output">[
-  {"name": "PEAR", "amount": 12}
-]</code></pre>
-        </div>
-      </div>
-      <p class="pc-demo__case-note" id="demo-case-note">A cleaned name and a numeric amount, shown as a fixed example.</p>
-    </div>
-
-    <div class="pc-demo__walkthrough" aria-labelledby="demo-walkthrough-title">
-      <div class="pc-demo__walkthrough-heading">
-        <div>
-          <p class="pc-demo__eyebrow">Explore the six stages</p>
-          <h3 id="demo-walkthrough-title">Acceptance has a boundary.</h3>
-        </div>
-        <div class="pc-demo__playback" role="group" aria-label="Walkthrough controls">
-          <button class="pc-demo__control" id="demo-play" type="button" aria-describedby="demo-motion-note">Play walkthrough</button>
-          <button class="pc-demo__control pc-demo__control--quiet" id="demo-replay" type="button">Replay</button>
-        </div>
-      </div>
-
-      <ol class="pc-demo__stages" aria-label="Candidate workflow">
-        <li><button class="pc-demo__stage" type="button" data-demo-stage="0" aria-current="step"><span class="pc-demo__stage-number" aria-hidden="true">01</span><span>Specification</span></button></li>
-        <li><button class="pc-demo__stage" type="button" data-demo-stage="1"><span class="pc-demo__stage-number" aria-hidden="true">02</span><span>Generation</span></button></li>
-        <li><button class="pc-demo__stage" type="button" data-demo-stage="2"><span class="pc-demo__stage-number" aria-hidden="true">03</span><span>Static checks</span></button></li>
-        <li><button class="pc-demo__stage" type="button" data-demo-stage="3"><span class="pc-demo__stage-number" aria-hidden="true">04</span><span>Isolated tests</span></button></li>
-        <li><button class="pc-demo__stage" type="button" data-demo-stage="4"><span class="pc-demo__stage-number" aria-hidden="true">05</span><span>Candidate acceptance</span></button></li>
-        <li><button class="pc-demo__stage pc-demo__stage--gate" type="button" data-demo-stage="5"><span class="pc-demo__stage-number" aria-hidden="true">06</span><span>Separate deployment gate</span><span class="pc-demo__gate-label">Not authorized</span></button></li>
-      </ol>
-
-      <div class="pc-demo__stage-detail" id="demo-stage-detail">
-        <p class="pc-demo__stage-kicker" id="demo-stage-kicker">Stage 1 of 6 · Specification</p>
-        <p id="demo-stage-explanation">Specify how names and amounts should be normalized, including rejection of a boolean amount.</p>
-      </div>
-      <p class="pc-demo__motion-note" id="demo-motion-note">Paused by default. Select any stage, or play the illustrated walkthrough.</p>
-    </div>
-  </div>
-
-  <p class="pc-demo__boundary">The stored results are 7 passing tests for NORMALIZE and 8 for SUMMARY. Both are accepted candidates; this showcase does not establish production deployment or general factory capability.</p>
-<noscript><p class="pc-demo__boundary">This static view shows the NORMALIZE example. Enable JavaScript to switch examples and explore the walkthrough.</p></noscript>
-</div></details>
-</div>
-</section>
 
 <section id="state"><div class="container">
-  <p class="label">Reviewed 18 November 2026 · results below retain their own evidence dates</p>
-  <h2>What has been demonstrated?</h2>
-  <p class="section-lead">The current project record and Pi adoption receipts identify accepted ProcessCore 1.0.12 from 16 November, including delivery status and selected-receipt usage summaries. The response contract and limited pytest support retain their separate 15 and 13 November acceptance dates. Gemini, an approved-task queue and bounded repository changes remain available. Runtime adoption, candidate acceptance, internal use and product deployment are separate decisions; earlier results retain their own dates.</p>
-  <p class="review-note" id="factory-usage-status"><strong>16 November — scoped 1.0.12 usage summary adopted.</strong> The main Factory command now reads an explicitly selected set of usage receipts, separates actual prompt starts from duplicate copies and simulations, and retains unknown token values. The post-adoption check verified installed sources and preservation of historical job records; the installed command was then used. One targeted Gemini review informed the adoption decision, within its disclosed source scope; it was not a complete independent audit. Selected receipts do not establish whole-account usage, provider billing, monetary cost or human time savings.</p>
-  <p class="review-note" id="factory-delivery-status"><strong>15 November — scoped 1.0.11 delivery status adopted.</strong> After its prescribed tests and separate Lab use, the delivery-status result was accepted, packaged and integrated into the main Factory runtime. The installed command distinguished packaged deliveries whose archives matched their receipts, tested-only results and a preserved historical failure. The post-adoption check verified installed sources and unchanged historical job files. Reading receipts is not atomic across other activity; archive size and hash agreement do not establish content correctness, authenticity, downstream deployment or customer acceptance.</p>
-  <p class="review-note" id="factory-value-contract"><strong>15 November — scoped 1.0.10 runtime adopted.</strong> A more explicit response contract for bounded tasks was accepted into the main Factory runtime. The stored post-adoption record verifies installed sources, rollback preimages and preservation of historical job files. Adoption itself ran no new model or production task. The later delivery-status and usage-summary adoptions are recorded separately above. Their prescribed candidate tests were known to the model. Independent review, reduced failure rates and practical human savings remain unestablished.</p>
-
-  <p class="review-note" id="factory-pytest-support"><strong>13 November — limited pytest support adopted.</strong> The main Factory runtime was upgraded as part of scoped ProcessCore 1.0.9 acceptance. The recorded post-adoption check verified the installed changes, rollback preimages and preservation of historical job files. Adoption itself ran no new production pytest or model job. Candidate and tests still share an interpreter; independent review and a live production shadow before adoption were not established. This is a bounded repository-test interface, not general support for arbitrary projects or independent protection against adversarial code.</p>
-  <p class="review-note" id="trustgate-contribution"><strong>9 November — an MCP configuration check merged.</strong> <a href="https://github.com/kirtanbhatt10/trustgate/pull/18" target="_blank" rel="noopener noreferrer">trustgate PR #18<span class="sr-only"> (opens in a new window)</span></a> adds a finding for unpinned package versions launched through npx, pnpm dlx, bunx or uvx. Exact version pins retain the existing lower-severity finding. The PR head matches the final recorded task submission. The work was prepared with Gemini through ProcessCore AI Factory, then reviewed, corrected and verified with ChatGPT Codex: additional review found version-range false negatives in the first output. The submission records 73 project tests and two additional checks on Linux/aarch64. The scanner reads configuration text without running its commands. Upstream merge confirms acceptance of this correction; independent human code review, downstream deployment and customer value are unverified.</p>
-  <p class="review-note" id="trustgate-editor-contribution"><strong>12 November — editor profile checks merged.</strong> The maintainer merged <a href="https://github.com/kirtanbhatt10/trustgate/pull/19" target="_blank" rel="noopener noreferrer">trustgate PR #19<span class="sr-only"> (opens in a new window)</span></a> at 16:57 CET, adding Cursor and VS Code Insiders user-profile checks. ProcessCore AI Factory generated the initial implementation. CodeRabbit AI review found a Windows path case issue; ChatGPT Codex corrected it and added a regression test. All nine native GitHub CI checks succeeded on the final submitted commit, including Linux, Windows and macOS jobs. The final change therefore includes post-generation work. The merge establishes upstream acceptance; a separate independent human code review, downstream adoption and customer benefit are not established. The scanner reads configuration without executing its commands.</p>
-  <p class="review-note" id="depdrift-contribution"><strong>13 November — SARIF dependency-report output accepted upstream.</strong> The maintainer merged <a href="https://github.com/mgkvibez/depdrift/pull/3" target="_blank" rel="noopener noreferrer">depdrift PR #3<span class="sr-only"> (opens in a new window)</span></a>, adding SARIF 2.1.0 output while preserving the existing JSON/Markdown and failure behavior. ProcessCore AI Factory with Gemini generated the initial implementation; ChatGPT Codex corrected its URI helper before submission. The contributor fork’s five native test jobs and separate schema/ingestion job succeeded; that matrix is not the upstream workflow, which remained Ubuntu-only. The maintainer approved the contribution, described reproduced checks and explicitly disclosed agent assistance. This is a fourth bounded Factory-prepared upstream acceptance, not a separate unaided human audit, downstream deployment, payment or measured savings.</p>
-  <p class="review-note" id="codeatlas-contribution"><strong>29 November — bounded MCP results released in CodeAtlas 0.9.3.</strong> The maintainer merged <a href="https://github.com/kutyfuty/codeatlas/pull/16" target="_blank" rel="noopener noreferrer">CodeAtlas PR #16<span class="sr-only"> (opens in a new window)</span></a> as <code>3321f5d30aa61d0abe27552c068fe2fc83fb378a</code>. The <code>find_cycles_and_dead_code</code> MCP tool sorts unreferenced symbols by file and line before applying its limit, supports a file-prefix filter, excludes test files by default and reports <code>total_unreferenced</code> after filtering. The maintainer credits the contribution in the <a href="https://github.com/kutyfuty/codeatlas/releases/tag/v0.9.3" target="_blank" rel="noopener noreferrer">0.9.3 release notes<span class="sr-only"> (opens in a new window)</span></a>. ChatGPT Codex assisted implementation and verification. The PR reports 109 tests on Python 3.10 and 3.12, and two targeted regressions that failed on the original revision and passed with the fix in a ProcessCore Factory sandbox on a Raspberry Pi. This website review read the native PR and release; it did not rerun those tests. Sandbox verification is kept separate from the earlier Factory-generated contributions. Independent unaided human review, downstream customer use and measured savings are unestablished.</p>
-  <p class="review-note" id="external-evidence-tools"><strong>12 November — two companion commands installed.</strong> A receipt-summary command evaluates recorded external-delivery evidence against the expected commit and required CI checks. A separate GitHub collector records a bounded observation and can replay it offline. Both initial 0.1.0 installations have their own adoption receipts; the GitHub collector’s later upgrade is described below. The installation-time observation at 16:54 CET correctly recorded PR #19 as open; the later native GitHub merge supersedes that historical PR-status field, without changing the stored receipt. Those companion installations did not change the main Factory runtime. These commands do not themselves establish review quality, provenance authenticity, execution permission or customer benefit.</p>
-  <p class="review-note" id="github-evidence-012"><strong>13 November — GitHub Evidence 0.1.2 adopted.</strong> The installed collector now captures CI inputs as well as replaying stored GitHub observations. It distinguishes a CI result from evidence that the run belongs to the intended pull request: successful capture or replay alone does not mean CI passed. The recorded installed-command checks passed, while the receipt-summary companion remains 0.1.0. This upgrade has its own adoption, separate from the main Factory runtime. Observations retain their capture time; there is no continuous refresh or execution permission.</p>
-  <p class="review-note" id="github-evidence-013"><strong>14 November — optional GitHub checkout evidence adopted.</strong> The separately installed 0.1.3 extension can compare supplied checkout logs against the expected PR, head/base/merge revision and complete required-job identities. Installed-command checks used synthetic API transport and two real historical job logs; they were not a fresh upstream CI run or source-authenticity proof. A checkout match does not replace the CI result or its PR binding. The previous 0.1.2 release remains preserved, and the receipt-summary companion stays 0.1.0. Refresh and execution authority remain explicit.</p>
-  <p class="review-note" id="factory-evidence-freshness"><strong>12 November — connecting a delivery to dated GitHub evidence in Lab.</strong> A separate Lab status command links a recorded Factory task and its original result to an external GitHub observation. An expired observation requested a refresh; a fresh capture then matched the same task and original result and recorded the later upstream merge. Eighteen native checks passed. The original candidate result stays unchanged. This integration is not deployed into the main Factory runtime; refresh is explicit, with no continuous tracking of the current commit. The two installed companion commands above retain their separate adoption status.</p>
-  <p class="review-note" id="portfolio-context-lab"><strong>12 November — one context-review experiment in Lab.</strong> A task-specific SSD–QCore–Factory context was used in one Gemini review, followed by host verification. The model supplied no supported finding; this is not proof that the context is complete or currently true. The storage-probe source was merged into the author’s repository. Production integration and automatic awareness of the whole portfolio remain unestablished. The later storage migration and recovery below have their own operational evidence; they were not established by the model review. Human time savings remain unmeasured.</p>
-  <p class="review-note" id="android-usb-package-check"><strong>28 November · Selected Lab packages checked over USB.</strong> A separate Lab launcher queues two selected Factory deliveries after packaging, using the hash from the original receipt. A locked Android device computes SHA-256 over USB; the Pi evaluates the returned value. The stored checks matched two original packages and detected a deliberately changed copy. When the Lab USB path was interrupted, the request stayed NEED_EVIDENCE; reconnecting completed the same request, and repeated packaging created no duplicate check. The two original verification records were read on Pi and matched the hashes pinned in the current project Resume. No model call was made in those tests. The older manually started session below retains its 26 November scope. Full Pi restart recovery is still pending; byte agreement does not establish code correctness, authenticity, production adoption or speed gains. Private device identifiers and operational paths are omitted.</p>
-  <p class="review-note" id="android-package-check"><strong>26 November · Android computes package hashes; the Pi checks the result.</strong> In a separate Lab, a manually started Android session completed two batches for two previously accepted Factory delivery ZIPs and one deliberately modified copy. The Pi verified all three returned SHA-256 values: both originals matched their pinned hashes, while the modified copy produced a mismatch. The two original result records match the hashes pinned in the project Resume. This website update read those records; it did not rerun the experiment. The phone computes hashes; the Pi assigns work and evaluates the result. The session is manually started and limited to 15 minutes. No model call was made in this recorded test. Matching a pinned hash checks byte identity, not code correctness, package authenticity or an independent content review. A production worker, automatic startup, reliability through prolonged inactivity and a speed or cost advantage remain unestablished. Private network details and raw operational receipts are not published.</p>
-  <p class="review-note" id="factory-internal-lab"><strong>16–17 November · Reversing a test entry in SQLite.</strong> A separate Lab accepted, packaged and used a synthetic dashboard example, a bookkeeping reversal proposal and the subsequent SQLite writer. On 17 November the writer posted one reversal against a synthetic entry. The original was preserved and a second call added no rows. The recorded acceptance covers this Lab test. Production adoption, use on real books and accounting sign-off remain open.</p>
+  <h2>Verified contributions and tests</h2>
+  <p class="review-note" id="external-contribution"><strong>8 November · Duplicate-title grouping.</strong> The maintainer merged <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6">agentswarm-data-tasks PR #6</a>. AI assisted the implementation and review. The <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6#issuecomment-6727969549">acceptance comment</a> records the project’s review.</p>
+  <p class="review-note" id="trustgate-contribution"><strong>9 November · MCP dependency pins.</strong> <a href="https://github.com/kirtanbhatt10/trustgate/pull/18">Trustgate PR #18</a> adds a check for unpinned package versions in local MCP launchers. AI assisted the contribution. The submission reports 73 project tests and two focused checks.</p>
+  <p class="review-note" id="trustgate-editor-contribution"><strong>12 November · Editor profiles and Windows paths.</strong> <a href="https://github.com/kirtanbhatt10/trustgate/pull/19">Trustgate PR #19</a> extends checks to Cursor and VS Code Insiders. A correction after AI review covers equivalent Windows paths. All nine CI checks passed on the submitted revision, and the maintainer merged it.</p>
+  <p class="review-note" id="depdrift-contribution"><strong>13 November · SARIF output.</strong> <a href="https://github.com/mgkvibez/depdrift/pull/3">Depdrift PR #3</a> adds SARIF 2.1.0 output for dependency findings. AI assisted the implementation and review. The contributor’s five verification jobs and separate schema/ingestion check passed. The maintainer approved and merged the change.</p>
+  <p class="review-note" id="codeatlas-contribution"><strong>29 November · Stable MCP results in CodeAtlas 0.9.3.</strong> The maintainer merged <a href="https://github.com/kutyfuty/codeatlas/pull/16">CodeAtlas PR #16</a> and shipped it in <a href="https://github.com/kutyfuty/codeatlas/releases/tag/v0.9.3">version 0.9.3</a>. The tool orders unused symbols before applying its limit, supports path filtering and reports the total after filtering. ChatGPT Codex assisted implementation and verification. The PR reports 109 tests on Python 3.10 and 3.12 and two focused regressions that failed on the original revision and passed with the fix.</p>
+  <p class="review-note"><strong>November · ZIP inspection.</strong> The recorded results for two changes were 23 and 29 passing tests. One correction also checked the packaged delivery used in its pilot.</p>
   <p class="review-note" id="storage-recovery"><strong>12 November — storage migration and recovery verified separately.</strong> QCore’s data directory was moved to SSD. A real Raspberry Pi restart confirmed the SSD mount, automatic return of all three QCore services and a subsequent read by the scheduled intake. Later, snapshots of two QCore databases were stored outside the Pi and restored on a separate computer. File hashes, database schemas, row counts and SQLite integrity checks matched. This establishes one migration/restart check and one off-device restoration of those two snapshots. It does not establish a whole-Pi backup, recurring backups, application speed gains or improved catalog accuracy. The original SD copy was retained. <a href="#qcore">The dated QCore pilot result remains separate.</a></p>
-  <p class="review-note" id="external-contribution"><strong>8 November — an external contribution merged.</strong> A deterministic duplicate-title grouping implementation generated with Gemini through ProcessCore AI Factory was merged as <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6" target="_blank" rel="noopener noreferrer">agentswarm-data-tasks PR #6<span class="sr-only"> (opens in a new window)</span></a>. The accepted file matches the final Factory-task submission. The maintainer account reports precision 1.000, recall 1.000 and 50 contract cases in an offline sandbox, plus source review; <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6#issuecomment-6727969549" target="_blank" rel="noopener noreferrer">its acceptance comment identifies itself as a project AI agent<span class="sr-only"> (opens in a new window)</span></a>. These scores concern a synthetic benchmark. Human code review, general reliability, paid use and customer value are unverified. This is separate from the author’s earlier migsafe contribution.</p>
-  <p class="review-note"><strong>5 November — accepted and used in the Lab.</strong> A ZIP-inspection correction passed its 23 prescribed tests, review, acceptance and packaging. The accepted correction then inspected the real delivery ZIP from that same pilot in a dedicated Lab copy. It was not deployed into a product. One paired direct-model/Factory observation does not establish a representative speed advantage or human-time savings.</p>
-  <p class="review-note"><strong>7–9 November — from a command-line candidate to internal use.</strong> Factory produced a command for inspecting one ZIP file. Its delivery records 29 completed tests, zero errors or failures, confirmed cleanup, candidate acceptance and packaging. The existing 23 behaviors and six new CLI cases are covered. Candidate and repository tests share an interpreter, so this suite does not establish adversarial independence. That candidate result records no product deployment. Subsequent receipts confirm actual Lab use and installation of a separate companion command. After Lab acceptance and shadow qualification, delivery-check 0.1.1 was adopted on 9 November at 00:13 CET. Three recorded installed-command cases accepted the matching job/archive pair, rejected a different expected job and rejected a different whole-ZIP hash. On 12 November all six installed-file hashes still matched the installation record. The previous utility release remains available for rollback. This companion adoption left the then-current main Factory runtime unchanged; the 13 November runtime upgrade is recorded separately above.</p>
-  <p class="review-note"><strong>Earlier failure preserved.</strong> The first repository result passed 20 prescribed methods, but review found an edge-case parsing error; that first result remains unaccepted. Later deliveries do not rewrite it.</p>
-  <p class="review-note">The separate lifecycle-report utility, installed on Pi on 25 October, validates and summarizes one fixed lifecycle JSON report format. Its acceptance recorded 114 matching runs across 57 test vectors in two orders; native Pi checks then passed 7/7. It does not verify the truth of the supplied report. <a href="media/processcore-lifecycle-summary-public-evidence-2026-10-29.html#qualification" target="_blank" rel="noopener noreferrer">Read the public acceptance summary and limits</a> · <a href="media/processcore-lifecycle-summary-public-evidence-2026-10-29.html#pi-installation" target="_blank" rel="noopener noreferrer">Pi installation summary</a>.</p>
-  <p class="review-note">This 17 November website review reconciled the current project Resume, the installed assembly description and the exact stored 15–16 November runtime-adoption records. The 13 November pytest and companion-adoption receipts, 12 November storage and Lab results, and earlier 14 October demonstrations retain their own dates and scopes. Private databases and raw operational records are not published. Candidate tests and model calls were not repeated. Total human review and handover effort, comparative monetary cost and customer benefit remain unmeasured.</p>
-  <details class="deeper" id="runtime-tools"><summary>Tools in the accepted assembly</summary><div class="deeper-body">
-    <p>The scoped 1.0.12 assembly combines the following tools. Each retains its own input contract and acceptance; a result from one does not approve an action in another project.</p>
-    <div class="grid">
-      <article class="card"><h3>Approved-task queue and worker</h3><p>Capture an explicitly approved task and its inputs before one bounded attempt. The canonical workspace permits one active execution. A timeout or unclear interrupted attempt is preserved for review rather than automatically retried. This is not an unattended daemon or permission to create further work.</p></article>
-      <article class="card"><h3>Bounded Python and repository work</h3><p>Value tasks and limited repository/pytest tasks have distinct verification contracts. Repository changes are constrained to the declared snapshot and paths. Repository candidates and their tests share an interpreter; code review remains necessary, and these checks do not establish general adversarial isolation.</p></article>
-      <article class="card"><h3>Pinned-source retrieval</h3><p>The accepted index covers 21 selected sources and checks their recorded hashes before use. Retrieval similarity helps locate material; it does not prove current truth, complete portfolio coverage or automatic synchronization with every project.</p></article>
-      <article class="card"><h3>Structured-claim gate</h3><p>The installed 0.1.3 gate compares selected fields and values against four permitted sources and preserves unsupported, stale and unknown results. It does not fact-check arbitrary prose or grant authority to act. The dated 0.1.2 example below remains historical.</p></article>
-      <article class="card"><h3>Delivery and external-evidence tools</h3><p>The separate delivery-check utility binds a ZIP to its expected task and archive hash. Receipt summary and GitHub Evidence distinguish observed PR/CI facts and their revision binding, with optional checkout evidence. A match does not establish authenticity, code correctness or customer acceptance.</p></article>
-      <article class="card"><h3>Delivery status and selected usage</h3><p>The main Factory command distinguishes tested-only and packaged results. Its optional usage summary reads only an explicitly pinned selection, removes duplicate copies and simulations, and preserves unknown values. It is not a whole-account invoice or a measurement of savings.</p></article>
-    </div>
-  </div></details>
-  <details class="deeper" id="component-details"><summary>Component versions and remaining checks</summary><div class="deeper-body">    <div class="status-row" aria-label="Reviewed ProcessCore component status">
-      <div class="status ok">
-        <div class="tag">✓ Scoped assembly</div>
-        <strong>ProcessCore 1.0.12</strong>
-        <p>Accepted on Pi with Gemini, the approved-task worker, bounded repository support, a limited pytest interface, an explicit task response contract, delivery status and selected-receipt usage summaries. Earlier accepted baselines retain their original dates and scopes.</p>
-      </div>
-      <div class="status ok">
-        <div class="tag">Installed utility</div><strong>Lifecycle-report summary</strong>
-        <p>One fixed-format task accepted with 114 matching runs and 7/7 native Pi checks. Earlier module records keep their original dates and scope.</p>
-      </div>
-      <div class="status watch">
-        <div class="tag">Active frontier</div>
-        <strong>Governed AI Factory</strong>
-        <p>The ZIP utility’s 0.1.1 binding checks are installed and have recorded operational checks. Duplicate-title grouping and both trustgate configuration checks are merged upstream, with their generation and review limits disclosed. Earlier failures retain their outcomes.</p>
-      </div>
-      <div class="status bound">
-        <div class="tag">Advisory reuse</div><strong>12 modeled conditions</strong>
-        <p>Previous results can inform a new task under an explicit contract. Fresh tests and acceptance remain required.</p>
-      </div>
-    </div>
-
-    
-    <p class="section-lead">Scoped release acceptance and component versions are separate records. The accepted 1.0.12 assembly includes separately versioned components; it does not renumber them, adopt every generated output or establish general production readiness. The following historical module checks retain their 14 October evidence date.</p>
-    <div class="grid">
-      <article class="card"><h3>Observation baseline v0.4</h3><p>The accepted observation baseline remains preserved. Earlier controlled runs demonstrated functional and semantic repeatability.</p></article>
-      <article class="card"><h3>Historical Factory module 0.1.3-rc.1</h3><p>The 14 October review found matching integrity across 29 installed manifest files. The new CLAIM-SUMMARY-002 record verifies 21 tests, 73 candidate calls and complete acceptance/delivery bindings. Original 0.1.0 records remain historical; they do not meet today’s completion-field requirements.</p></article>
-      <article class="card"><h3>Read-only claim gate 0.1.2</h3><p>Installed with matching integrity across 12 manifest files. It checks selected scalar values and types against permitted sources and retains separate results for each claim.</p></article>
-      <article class="card"><h3>Lifecycle-report utility</h3><p>A two-file task completed its own qualification, acceptance and source adoption; the utility was installed on Pi on 25 October. It validates a fixed report format and projects its recorded outcome. The later repository deliveries have their own scope; total human-effort measurement remains open.</p></article>
-    </div></div></details>
 </div></section>
 
 <section id="boundaries"><div class="container">
@@ -968,7 +357,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
   <h2>Look inside the engineering.</h2>
   <p class="section-lead">Inspect how ProcessCore records evidence and keeps decisions about changes explicit. The historical module-runner demonstrations have their own execution boundary; current repository checks require separate review and are not evidence of adversarial independence.</p>
   <details class="deeper" id="evidence-design"><summary>Evidence, sources and decisions</summary><div class="deeper-body">
-    
+
     <p class="section-lead">
       ProcessCore records what was observed, where it came from and which rules apply. Human or AI interpretation remains a separate step.
     </p>
@@ -1000,77 +389,8 @@ section, #contact, #top { scroll-margin-top: 110px; }
       <strong>Control-path invariant:</strong>
       ACTUAL_STATE ≠ EXPECTED_STATE ≠ POLICY_DECISION ≠ AUTHORIZATION ≠ EFFECT.
       Detecting a difference does not create permission to change it.
-    </div>    <figure class="proof-art">
-      <div class="proof-art-head"><span>EVIDENCE WORKBENCH</span><span>Illustrative workflow</span></div>
-      <svg viewBox="0 0 500 430" role="img" aria-labelledby="workbench-title workbench-desc">
-        <title id="workbench-title">Two historical tested candidates, with deployment as a separate gate</title>
-        <desc id="workbench-desc">The original Factory 0.1.0 jobs produced NORMALIZE with seven passing tests and SUMMARY with eight. Both are accepted candidates. The runner in the 14 October recording is 0.1.3-rc.1; its verification includes a NORMALIZE control from that session. Product deployment remains a separate decision.</desc>
-        <defs>
-          <pattern id="workbench-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1a3448"/></pattern>
-          <linearGradient id="module-fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#123347"/><stop offset="1" stop-color="#091724"/></linearGradient>
-        </defs>
-        <rect width="500" height="430" fill="url(#workbench-dots)"/>
-        <g fill="none" stroke="#376783" stroke-width="2">
-          <path d="M250 72V102M250 182V212M140 232V202H360V232M140 301V335H360V301M250 335V352"/>
-          <path d="M62 55H30V363H62M438 55H470V363H438" stroke="#19394d"/>
-        </g>
-        <rect x="150" y="30" width="200" height="42" rx="7" fill="#0b1c2b" stroke="#376783"/>
-        <text x="250" y="56" fill="#a6cde4" text-anchor="middle" font-size="12" class="mono">EXPLICIT SPECIFICATION</text>
-        <g stroke="#50809a" stroke-width="2"><path d="M201 98V107M219 98V107M237 98V107M255 98V107M273 98V107M291 98V107M201 179V188M219 179V188M237 179V188M255 179V188M273 179V188M291 179V188M166 123H177M166 141H177M166 159H177M323 123H334M323 141H334M323 159H334"/></g>
-        <rect x="177" y="107" width="146" height="72" rx="8" fill="url(#module-fill)" stroke="#7dd3fc"/>
-        <text x="250" y="136" fill="#f1f8fc" text-anchor="middle" font-size="18" font-weight="700">ProcessCore</text>
-        <text x="250" y="159" fill="#7dd3fc" text-anchor="middle" font-size="11" class="mono">FACTORY 0.1.0 JOBS</text>
-        <g>
-          <rect x="62" y="232" width="156" height="69" rx="9" fill="#0b222b" stroke="#327e70"/>
-          <text x="82" y="258" fill="#dff8ef" font-size="13" font-weight="700" class="mono">NORMALIZE</text>
-          <text x="82" y="281" fill="#5ee7b1" font-size="12">7 tests passed</text>
-          <rect x="282" y="232" width="156" height="69" rx="9" fill="#0b222b" stroke="#327e70"/>
-          <text x="302" y="258" fill="#dff8ef" font-size="13" font-weight="700" class="mono">SUMMARY</text>
-          <text x="302" y="281" fill="#5ee7b1" font-size="12">8 tests passed</text>
-        </g>
-        <circle cx="250" cy="335" r="4" fill="#7dd3fc"/>
-        <rect x="117" y="352" width="266" height="49" rx="7" fill="#201e17" stroke="#9d823a" stroke-dasharray="4 4"/>
-        <text x="250" y="372" fill="#fbbf24" text-anchor="middle" font-size="11" font-weight="650">SEPARATE DEPLOYMENT DECISION</text>
-        <text x="250" y="390" fill="#c4b994" text-anchor="middle" font-size="10">Candidate acceptance does not authorize deployment.</text>
-      </svg>
-      <figcaption>Original jobs: Factory 0.1.0. Stored evidence reviewed on 14 October 2026. This illustration does not connect to or execute the Pi.</figcaption>
-    </figure></div></details>
-  <details class="deeper" id="factory"><summary>Reuse — when earlier work can inform a new task</summary><div class="deeper-body">
-    <h3>Use earlier work with explicit limits.</h3>
-    <p class="section-lead">Module 0.1.3-rc.1 checks 12 modeled conditions against an explicit contract for a new job. Its reviewed profiles currently cover the NORMALIZE and SUMMARY candidates. A matching result can supply reference context for new generation; it does not transfer the earlier task's authorization.</p>
-    <div class="callout"><strong>Fresh acceptance required:</strong> the check is advisory, supported by bounded tests and code review. It is not a formal proof, automatic execution permission or measured token-saving result. Unsupported requirements remain reference-only.</div></div></details><details class="deeper" id="effect"><summary>Runtime control — detecting a change and authorizing an action</summary><div class="deeper-body">
-    <h3>Detection, policy and authorization are separate.</h3>
-    <p class="section-lead">
-      Current research keeps actual state, expected state, policy decision, authorization and effect as distinct boundaries. A system may detect drift and even produce a policy decision without thereby gaining authority to change reality.
-    </p>
-
-    <div class="callout">
-      <strong>Persistence boundary:</strong>
-      one successful bounded invocation is still not continuing execution authority.
-      PERSISTENCE ≠ ACTIVATION ≠ EXECUTION AUTHORITY ≠ EFFECT.
-    </div>
-
-    <div class="grid">
-      <article class="card">
-        <h3>Actual vs expected</h3>
-        <p>Observed state is evidence. Expected state comes from valid project-scoped authority. Their difference is a classification result, not remediation authority.</p>
-      </article>
-      <article class="card">
-        <h3>Policy decision</h3>
-        <p>A deterministic policy decision may establish whether an effect is eligible for consideration. It does not itself authorize the effect.</p>
-      </article>
-      <article class="card">
-        <h3>Authorization + effect</h3>
-        <p>Any state-changing effect requires separate explicit authorization. If an effect occurs, its receipt and post-effect observation must remain independently inspectable and create new evidence.</p>
-      </article>
-    </div>
-
-    <div class="callout">
-      <strong>Version boundary:</strong>
-      this post-v0.4 work remains bounded research and validation.
-      The bounded no-effect invocation is not proof of general runtime readiness, not a declared ProcessCore v0.5 release,
-      not live autonomous remediation and not a production-readiness claim.
-    </div></div></details><details class="deeper" id="validation"><summary>Validation — checking the rules as well as the result</summary><div class="deeper-body">
+    </div>    </div></details>
+  <details class="deeper" id="validation"><summary>Validation — checking the rules as well as the result</summary><div class="deeper-body">
     <h3>Validation is not authority.</h3>
     <p class="section-lead">
       ProcessCore has repeatedly preserved validator failures for read-only reconciliation rather than treating a red result as automatic proof that the underlying implementation or authoritative state is wrong.
@@ -1119,9 +439,9 @@ section, #contact, #top { scroll-margin-top: 110px; }
       <article class="card"><h3>Decide what to verify</h3><p>Identify missing terms and prepare supplier questions. Confirmation remains a separate step before a purchasing decision.</p></article>
     </div>
     <div class="callout">
-      <strong>Project status reconciled — 24 October 2026:</strong> external assessment and customer acceptance remain pending. The 14 October review of shadow candidate 0.1.38 recorded 579 passing regression tests, including supplier-reply work; those tests were not rerun for this update. Closing the active work item does not establish production adoption, completion of a Factory job or a purchasing outcome.
+      <strong>Project status reconciled — 24 October 2026:</strong> external assessment and customer acceptance remain pending. The 14 October review of shadow candidate 0.1.38 recorded 579 passing regression tests, including supplier-reply work; those tests were not rerun for this update. A supplier match requires separate confirmation of purchase terms.
     </div>
-    <p class="review-note">This status belongs to AgriCore and does not advance the ProcessCore Factory claim.</p></div></details>
+    <p class="review-note">AgriCore has its own acceptance record.</p></div></details>
   <details class="deeper" id="qcore"><summary>QCore — internal catalog status</summary><div class="deeper-body"><div class="callout"><strong>Status reconciled — <time datetime="2026-11-01">1 November 2026</time>:</strong> The previous QCore 0.21.0 pilot completed on 27 October with 20 proposals: 5 accepted and 15 deferred, and 52 internal profiles at that checkpoint. Its accepted claims describe organizational background rather than concrete current products or activities. The separate 0.22 pilot finished on 30 October after 24 hours and 4 minutes: 20 proposals, 2 accepted and 18 deferred. It missed the predefined minimum of three new internal profiles, so acceptance is <strong>FAIL</strong>. Its reporting correction does not change that result. There are no QCore commercial releases. Internal profile acceptance does not establish independent accuracy or customer value, and does not change the separate Golden release.</div><p><strong>Separate storage evidence — <time datetime="2026-11-12">12 November 2026</time>:</strong> the data directory was moved to SSD, the services returned after a real reboot, and two database snapshots were restored outside the Pi with matching hashes and database checks. This operational result does not change the closed pilot’s FAIL decision or establish catalog accuracy. <a href="#storage-recovery">Read the storage and recovery scope.</a></p>
     <p class="review-note" id="qcore-runtime-update"><strong>Technical runtime update — <time datetime="2026-11-15">15 November 2026</time>:</strong> QCore 0.22.3 was adopted on Pi with selected PDF-source handling and organization-name context. The stored readback verifies the running version and preservation of existing profile data. The switch added no model call, profile, new pilot or Golden release. This is technical adoption; the closed 30 October pilot remains FAIL, and independent content accuracy and customer value remain unmeasured.</p>
       <p id="qcore-isolated-candidate"><strong>17 November · Isolated qualification.</strong> A separate candidate passed switch and rollback checks on synthetic data.</p>
@@ -1131,7 +451,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <section id="archive"><div class="container"><p class="label">Project history</p>
   <details class="deeper" id="historical-material"><summary>Earlier architectural snapshot — August 2026</summary><div class="deeper-body">
-    
+
     <p class="section-lead">
       ProcessCore evolved from an earlier technology-intelligence and ecosystem-discovery architecture.
       Historical material remains available as project lineage rather than being rewritten as the current model.
@@ -1150,7 +470,11 @@ section, #contact, #top { scroll-margin-top: 110px; }
       </div>
     </div></div></details>
 </div></section>
-<section id="lab-period-continuity"><div class="container"><div class="label">Separate Lab tool · 19 November 2026</div><h2>A corrected balance needs renewed evidence.</h2><p>In a host-verified test of the v5 Lab artifact, a one-cent upstream correction invalidated the balance-transfer chain across three synthetic months, including after a backup restore. Renewing each link restored an independently matching account while the conflicting account stayed unresolved until its destination evidence agreed with the correction. The approved journal and book bytes were unchanged.</p><p>This is a scoped synthetic host test. The accompanying model review was advisory and found no supported issue within supplied excerpts; it was not an independent runtime audit. The artifact is separate from the accepted Factory runtime. Production deployment, use on real books, accounting sign-off and human time savings remain unestablished.</p><p><a href="projekty.html#processcore">Český přehled →</a> · <a href="projects.html#processcore">English project note →</a></p></div></section>
+<section id="lab-period-continuity"><div class="container">
+  <p class="label">Laboratory test · 19 November 2026</p>
+  <h2>A corrected balance required renewed verification</h2>
+  <p>In a three-month synthetic test, a correction invalidated the affected transfers. After reconfirmation, only the matching account carried forward, and the approved books were preserved. The result covers the synthetic case.</p>
+</div></section>
 <section id="speaking"><div class="container"><div class="label">Proposed technical talk · not submitted</div><h2>When an AI job says “done”, what evidence should survive?</h2><p class="section-lead">A 25-minute case-based talk for software and AI practitioners, followed by questions.</p><details class="deeper"><summary>Read the proposed abstract</summary><div class="deeper-body"><p>A success message, a passing test suite and a merged contribution answer different questions. This talk examines two small cases from an AI-assisted software workflow: a deliberately forged report that claimed 999 passes before the worker completed verification, and a Windows path-deduplication bug found during review of a generated contribution.</p><p>Using the recorded terminal outcome, pinned correction and upstream discussion, we trace which component supplied each claim, what the checks observed, and what remained a separate acceptance decision. We also distinguish mocked path semantics from native-platform tests and an AI review from independent human review.</p><p>Attendees leave with a practical way to describe completion evidence and its limits in a small coding task. The examples are bounded engineering results, not a benchmark of general model reliability, a product pitch or a claim of measured cost savings.</p></div></details><p class="review-note">Speaker: Antonín Dospiva, independent systems architect and creator of ProcessCore. This is a prepared proposal, not a conference acceptance or a submitted application.</p></div></section>
 
 </main>
@@ -1188,247 +512,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 </footer>
 
 
-<script>
-(function () {
-  "use strict";
-
-  function initDemo() {
-    const root = document.getElementById("demo-showcase");
-    if (!root || root.dataset.demoReady === "true") return;
-    root.dataset.demoReady = "true";
-
-    // These fixtures illustrate stored candidate behavior. No Python, network,
-    // or Pi execution occurs in this browser widget.
-    const jobs = {
-      normalize: {
-        title: "Normalize names and amounts",
-        description: "Trim and uppercase names, then convert amounts to integers.",
-        tests: 7,
-        specification: "Specify how names and amounts should be normalized, including rejection of a boolean amount.",
-        cases: {
-          valid: {
-            input: '[\n  {"name": "  pear ", "amount": "12"}\n]',
-            output: '[\n  {"name": "PEAR", "amount": 12}\n]',
-            note: "A cleaned name and a numeric amount, shown as a fixed example."
-          },
-          invalid: {
-            input: '[\n  {"name": "  pear ", "amount": true}\n]',
-            output: "ValueError",
-            note: "A boolean amount is invalid. The fixed expected result is ValueError."
-          }
-        }
-      },
-      summary: {
-        title: "Summarize validated records by category",
-        description: "Validate every row before deduplication, then count and total by category.",
-        tests: 8,
-        specification: "Specify row validation, ID deduplication, and totals by category. Every row must validate before duplicate IDs are removed.",
-        cases: {
-          valid: {
-            input: '[\n  {"id": "1", "category": "a", "value": 3},\n  {"id": "2", "category": "a", "value": -1}\n]',
-            output: '{\n  "a": {"count": 2, "total": 2}\n}',
-            note: "Two distinct records in category a produce count 2 and total 2, shown as a fixed example."
-          },
-          invalid: {
-            input: '[\n  {"id": "1", "category": "a", "value": 3},\n  {"id": "1", "category": "a", "value": true}\n]',
-            output: "ValueError",
-            note: "The second row has a duplicate ID and an invalid boolean value. Validation happens before deduplication, so it still raises ValueError."
-          }
-        }
-      }
-    };
-    const stageTitles = ["Specification", "Generation", "Static checks", "Isolated tests", "Candidate acceptance", "Separate deployment gate"];
-    const tabs = Array.from(root.querySelectorAll("[data-demo-job]"));
-    const cases = Array.from(root.querySelectorAll("[data-demo-case]"));
-    const stages = Array.from(root.querySelectorAll("[data-demo-stage]"));
-    const play = root.querySelector("#demo-play");
-    const replay = root.querySelector("#demo-replay");
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let jobKey = "normalize";
-    let caseKey = "valid";
-    let stageIndex = 0;
-    let timer = null;
-    let playing = false;
-
-    function setText(id, value) {
-      root.querySelector("#" + id).textContent = value;
-    }
-
-    function renderControls() {
-      play.disabled = motion.matches;
-      play.textContent = playing ? "Pause walkthrough" : "Play walkthrough";
-      replay.textContent = motion.matches ? "Reset walkthrough" : "Replay";
-      setText("demo-motion-note", motion.matches
-        ? "Reduced motion is enabled. Select stages manually; reset returns to the first stage."
-        : playing
-          ? "Playing an illustrated sequence of fixed examples. Pause or select any stage."
-          : "Paused. Select any stage, or play the illustrated walkthrough.");
-    }
-
-    function pause() {
-      if (timer !== null) window.clearTimeout(timer);
-      timer = null;
-      playing = false;
-      renderControls();
-    }
-
-    function renderStage() {
-      const job = jobs[jobKey];
-      const explanations = [
-        job.specification,
-        "Generate a Python candidate against the job specification. Generated code remains a candidate at this stage.",
-        "Check the candidate against static validation rules before isolated testing. This illustration does not rerun those checks.",
-        job.tests + " passing tests are recorded for this candidate. Those results apply to this job and its tested scope.",
-        "The candidate has been accepted with its stored evidence. Acceptance does not itself authorize deployment into a product.",
-        "Deployment requires a separate decision. Production deployment is not authorized by this candidate acceptance or by this browser showcase."
-      ];
-      stages.forEach(function (button, index) {
-        if (index === stageIndex) button.setAttribute("aria-current", "step");
-        else button.removeAttribute("aria-current");
-      });
-      setText("demo-stage-kicker", "Stage " + (stageIndex + 1) + " of 6 · " + stageTitles[stageIndex]);
-      setText("demo-stage-explanation", explanations[stageIndex]);
-    }
-
-    function renderJob() {
-      const job = jobs[jobKey];
-      const fixture = job.cases[caseKey];
-      tabs.forEach(function (tab) {
-        const selected = tab.dataset.demoJob === jobKey;
-        tab.setAttribute("aria-selected", String(selected));
-        tab.tabIndex = selected ? 0 : -1;
-      });
-      cases.forEach(function (button) {
-        button.setAttribute("aria-pressed", String(button.dataset.demoCase === caseKey));
-      });
-      root.querySelector("#demo-job-panel").setAttribute("aria-labelledby", "demo-tab-" + jobKey);
-      setText("demo-job-title", job.title);
-      setText("demo-job-description", job.description);
-      setText("demo-proof-text", "Accepted candidate · " + job.tests + " stored tests passed");
-      setText("demo-input", fixture.input);
-      setText("demo-output", fixture.output);
-      setText("demo-result-kind", caseKey === "invalid" ? "Expected rejection" : "Valid result");
-      setText("demo-case-note", fixture.note);
-      root.querySelector("#demo-result-panel").classList.toggle("pc-demo__code-panel--error", caseKey === "invalid");
-      renderStage();
-    }
-
-    function selectJob(key) {
-      if (!Object.prototype.hasOwnProperty.call(jobs, key)) return;
-      pause();
-      jobKey = key;
-      caseKey = "valid";
-      stageIndex = 0;
-      renderJob();
-    }
-
-    function scheduleNext() {
-      if (!playing || motion.matches || document.hidden) {
-        pause();
-        return;
-      }
-      timer = window.setTimeout(function () {
-        timer = null;
-        if (!playing || motion.matches || document.hidden) {
-          pause();
-          return;
-        }
-        stageIndex += 1;
-        renderStage();
-        if (stageIndex === stages.length - 1) pause();
-        else scheduleNext();
-      }, 2800);
-    }
-
-    function start() {
-      pause();
-      if (motion.matches || document.hidden) return;
-      if (stageIndex === stages.length - 1) {
-        stageIndex = 0;
-        renderStage();
-      }
-      playing = true;
-      renderControls();
-      scheduleNext();
-    }
-
-    tabs.forEach(function (tab, index) {
-      tab.addEventListener("click", function () { selectJob(tab.dataset.demoJob); });
-      tab.addEventListener("keydown", function (event) {
-        let nextIndex;
-        if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
-        else if (event.key === "ArrowLeft") nextIndex = (index + tabs.length - 1) % tabs.length;
-        else if (event.key === "Home") nextIndex = 0;
-        else if (event.key === "End") nextIndex = tabs.length - 1;
-        else return;
-        event.preventDefault();
-        selectJob(tabs[nextIndex].dataset.demoJob);
-        tabs[nextIndex].focus();
-      });
-    });
-    cases.forEach(function (button) {
-      button.addEventListener("click", function () {
-        pause();
-        caseKey = button.dataset.demoCase;
-        renderJob();
-      });
-    });
-    stages.forEach(function (button) {
-      button.addEventListener("click", function () {
-        pause();
-        stageIndex = Number(button.dataset.demoStage);
-        renderStage();
-      });
-    });
-    play.addEventListener("click", function () { if (playing) pause(); else start(); });
-    replay.addEventListener("click", function () {
-      pause();
-      stageIndex = 0;
-      renderStage();
-      if (!motion.matches) start();
-    });
-    document.addEventListener("visibilitychange", function () { if (document.hidden) pause(); });
-    window.addEventListener("pagehide", pause);
-    root.addEventListener("toggle", function () { if (!root.open) pause(); });
-    if (typeof motion.addEventListener === "function") motion.addEventListener("change", pause);
-    else if (typeof motion.addListener === "function") motion.addListener(pause);
-
-    renderJob();
-    renderControls();
-  }
-
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initDemo, { once: true });
-  else initDemo();
-}());
-
-
-(function () {
-  "use strict";
-  function revealHashTarget() {
-    const hash = window.location && window.location.hash;
-    if (!hash || hash.length < 2) return;
-    let id;
-    try { id = decodeURIComponent(hash.slice(1)); } catch (_) { return; }
-    const target = document.getElementById(id);
-    if (!target) return;
-    let node = target;
-    while (node) {
-      if (node.tagName === "DETAILS") node.open = true;
-      node = node.parentElement;
-    }
-    if (typeof target.scrollIntoView === "function" && typeof window.requestAnimationFrame === "function") {
-      window.requestAnimationFrame(function () { target.scrollIntoView({ block: "start", behavior: "auto" }); });
-    }
-  }
-  window.addEventListener("hashchange", revealHashTarget);
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", revealHashTarget, { once: true });
-  else revealHashTarget();
-}());
-
-</script>
 <script>function revealEvidence(){let t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t)return;let d=t.closest("details");while(d){d.open=true;d=d.parentElement.closest("details");}t.scrollIntoView({block:"start"});}window.addEventListener("hashchange",revealEvidence);if(location.hash)revealEvidence();</script></body>
 </html>
-
-
 
 
