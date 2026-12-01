@@ -189,3 +189,8 @@ CodeAtlas 0.9.3 includes [PR #16](https://github.com/kutyfuty/codeatlas/pull/16)
 ## Public HoubarSky update · 1 December 2026
 
 Both language cards now identify deployed 0.7.46 and its first password-protected diary-backup offer after five saved entries. Public health matched merged HoubarSky PR #51 at 6f9cfe1c297c773fcd92225609083712a41e5d79. The linked PR retains its original checks; this portfolio update does not rerun them or establish family testing or a saved backup file. New public copy contains no internal tools, operational records or confidential implementation details. Manual PR #28–#30 and all other project boundaries are preserved.
+
+## Accepted open-source contributions · 1 December 2026
+
+- [Rhinotape PR #91](https://github.com/Hoaiduc195/rhinotape/pull/91) adds offline tool-failure replay and opt-in repeat playback to the MCP stdio proxy. [Regression and maintainer checks](engineering.html#rhinotape-replay).
+- [isis-report-lib PR #156](https://github.com/thepaneb/isis-report-lib/pull/156) integrates JSONL support for `generate` and `render`, preserving the original commit author. [Integration and test evidence](engineering.html#isis-report-jsonl).
