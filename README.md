@@ -185,3 +185,7 @@ Both language cards distinguish the completed 27 November public HoubarSky test 
 ## Bounded evidence update · 30 November 2026
 
 CodeAtlas 0.9.3 includes [PR #16](https://github.com/kutyfuty/codeatlas/pull/16) for stable ordering before the limit, path filtering and a total count. ChatGPT Codex assisted implementation and verification. [Public case](case-codeatlas.html).
+
+## Public HoubarSky update · 1 December 2026
+
+Both language cards now identify deployed 0.7.46 and its first password-protected diary-backup offer after five saved entries. Public health matched merged HoubarSky PR #51 at 6f9cfe1c297c773fcd92225609083712a41e5d79. The linked PR retains its original checks; this portfolio update does not rerun them or establish family testing or a saved backup file. New public copy contains no internal tools, operational records or confidential implementation details. Manual PR #28–#30 and all other project boundaries are preserved.
