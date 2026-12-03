@@ -194,3 +194,9 @@ Both language cards now identify deployed 0.7.46 and its first password-protecte
 
 - [Rhinotape PR #91](https://github.com/Hoaiduc195/rhinotape/pull/91) adds offline tool-failure replay and opt-in repeat playback to the MCP stdio proxy. [Regression and maintainer checks](engineering.html#rhinotape-replay).
 - [isis-report-lib PR #156](https://github.com/thepaneb/isis-report-lib/pull/156) integrates JSONL support for `generate` and `render`, preserving the original commit author. [Integration and test evidence](engineering.html#isis-report-jsonl).
+
+## Public project boundaries · 3 December 2026
+
+The current Czech and English cards distinguish the closed AgriCore Market prototype from the separate [Farm tools by Kosířská](https://agricore-provoz.tondad80.chatgpt.site/en) service. No external Market assessment or customer acceptance is established; earlier dated pending-assessment notes above are historical. The supplier-search job was not reopened. Sirona now focuses on Aqua and Tera; its former agriculture route redirects to the separate service.
+
+The live Kosířská website links to [Farm tools](https://www.kosirska-ah.cz/precizni-zemedelstvi/) and an [advisory enquiry form](https://pripady-szif-soukrome.up.railway.app/klient/poptavka/). The form states that a case is created after email confirmation. This check read the public entry points without submitting a form, importing data, verifying registry results or accepting a customer case. Technical deployment and public availability remain separate from operational validation.
