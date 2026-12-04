@@ -200,3 +200,7 @@ Both language cards now identify deployed 0.7.46 and its first password-protecte
 The current Czech and English cards distinguish the closed AgriCore Market prototype from the separate [Farm tools by Kosířská](https://agricore-provoz.tondad80.chatgpt.site/en) service. No external Market assessment or customer acceptance is established; earlier dated pending-assessment notes above are historical. The supplier-search job was not reopened. Sirona now focuses on Aqua and Tera; its former agriculture route redirects to the separate service.
 
 The live Kosířská website links to [Farm tools](https://www.kosirska-ah.cz/precizni-zemedelstvi/) and an [advisory enquiry form](https://pripady-szif-soukrome.up.railway.app/klient/poptavka/). The form states that a case is created after email confirmation. This check read the public entry points without submitting a form, importing data, verifying registry results or accepting a customer case. Technical deployment and public availability remain separate from operational validation.
+
+## Separate farm-application enquiry · 4 December 2026
+
+The Czech and English grant-advisory cards now link to Kosířská’s separate custom-application enquiry page. It asks for the workflow, people and desired output, without operating files or customer details in the first contact. The public offer is separate from grant-advisory intake and does not establish a completed commission, operational acceptance or customer adoption. Both language pages were read directly; no email or form was sent.
