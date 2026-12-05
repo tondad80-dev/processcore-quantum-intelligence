@@ -204,3 +204,7 @@ The live Kosířská website links to [Farm tools](https://www.kosirska-ah.cz/pr
 ## Separate farm-application enquiry · 4 December 2026
 
 The Czech and English grant-advisory cards now link to Kosířská’s separate custom-application enquiry page. It asks for the workflow, people and desired output, without operating files or customer details in the first contact. The public offer is separate from grant-advisory intake and does not establish a completed commission, operational acceptance or customer adoption. Both language pages were read directly; no email or form was sent.
+
+### 5 December 2026 — accepted Czech Gulliver documentation
+
+[Gulliver PR #296](https://github.com/laaielichter/Gulliver/pull/296) was merged on 4 December as `1890c5abbf1b4fa78c648f90980c03200effe929`. The CZ/EN project cards link the Czech quick start and initial MCP setup guide. Commands, flags and sample values are unchanged; this records documentation acceptance, not a new feature or customer deployment.
