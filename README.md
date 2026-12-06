@@ -208,3 +208,7 @@ The Czech and English grant-advisory cards now link to Kosířská’s separate 
 ### 5 December 2026 — accepted Czech Gulliver documentation
 
 [Gulliver PR #296](https://github.com/laaielichter/Gulliver/pull/296) was merged on 4 December as `1890c5abbf1b4fa78c648f90980c03200effe929`. The CZ/EN project cards link the Czech quick start and initial MCP setup guide. Commands, flags and sample values are unchanged; this records documentation acceptance, not a new feature or customer deployment.
+
+### 6 December 2026 — accepted SARIF CLI error handling
+
+The CZ/EN cards and engineering notes record the accepted [Depdrift CLI correction](https://github.com/mgkvibez/depdrift/commit/482fda55710cb9922c84acb8afe36eee83e99314): path-validation failures return status 2, readable stderr and empty stdout. Post-merge CI passed on Python 3.9 and 3.12. AI assisted the change; native Windows execution and customer deployment remain unverified.
