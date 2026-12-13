@@ -38,7 +38,6 @@
 @media(max-width:760px){.web-offer-examples .web-examples-grid{grid-template-columns:1fr}}
 
 /* Working design previews remain distinct from the author's own applications. */
-.web-demo-examples .web-examples-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .web-demo-examples .web-example{display:flex;flex-direction:column}
 .web-demo-examples .web-example-links{margin-top:auto;padding-top:18px}
 .web-demo-examples .web-demo-note{font-size:13px;margin-top:12px;color:var(--cyan)}
