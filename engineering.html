@@ -300,7 +300,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <div class="banner record-dates">
   <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-  <a href="#state">Latest contribution evidence <time datetime="2026-12-14">14 Dec 2026</time></a>
+  <a href="#state">Latest contribution evidence <time datetime="2026-12-16">16 Dec 2026</time></a>
 </div>
 
 <nav>
@@ -378,6 +378,20 @@ section, #contact, #top { scroll-margin-top: 110px; }
         </tr>
       </thead>
       <tbody role="rowgroup">
+        <tr id="dataprof-cli-encoding" role="row">
+          <td role="cell"><time datetime="2026-12-16">16 Dec</time></td>
+          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/pull/1595">PR #1595</a></th>
+          <td role="cell">The maintainer merged <code>--encoding</code> for <code>python -m dataprof.check</code>. The CLI can check local CSV files in Latin-1 or Windows-1252 and uses UTF-8 by default.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The PR reports 263 passed and 7 skipped in the CLI and encoding suites. The saved report records the selected encoding, original size and digest. Codex assisted implementation and verification.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/49814333556">Passed</a></td>
+        </tr>
+        <tr id="agentest-sibling-ordering" role="row">
+          <td role="cell"><time datetime="2026-12-16">16 Dec</time></td>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/884">PR #884</a></th>
+          <td role="cell">The maintainer merged two synthetic OpenTelemetry traces for <code>T2-009</code>. A summary write passes after both parallel reads and fails when it overlaps the subject read.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The PR reports 81 passing tests. The CLI returned exit code 0 for the passing trace and 1 for the failing trace. AI assisted preparation of the fixtures and regression test.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/49698498356">Passed</a></td>
+        </tr>
         <tr id="gru-fork-review" role="row">
           <td role="cell"><time datetime="2026-12-14">14 Dec</time></td>
           <th scope="row" role="rowheader">Gru <a href="https://github.com/fotoetienne/gru/pull/993">PR #993</a></th>
@@ -664,7 +678,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </div>
     <div class="signature record-dates">
       <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-      <a href="#state">Latest contribution evidence <time datetime="2026-12-14">14 Dec 2026</time></a>
+      <a href="#state">Latest contribution evidence <time datetime="2026-12-16">16 Dec 2026</time></a>
       <a href="#evidence">Recorded demos <time datetime="2026-10-14">14 Oct 2026</time></a>
     </div>
   </div>
