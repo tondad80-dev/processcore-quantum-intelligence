@@ -152,7 +152,7 @@ Antonín Dospiva (`tondad80-dev`) contributed a check to migsafe for PostgreSQL 
 For a possible collaboration, send a small Python task with sample input, the expected output and what should count as failure. If it fits the prototype, we can discuss a bounded experiment, its tests and the evidence needed to judge the result.
 
 **Antonín Dospiva — Systems Architect**  
-[LinkedIn](https://www.linkedin.com/in/tonda-dospiva-b160281a7/) · [Repository](https://github.com/tondad80-dev/processcore-quantum-intelligence) · [Contribution guidance](CONTRIBUTING.md)
+[LinkedIn](https://www.linkedin.com/in/antonin-dospiva/) · [Repository](https://github.com/tondad80-dev/processcore-quantum-intelligence) · [Contribution guidance](CONTRIBUTING.md)
 
 ## License
 
