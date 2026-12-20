@@ -81,3 +81,83 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* The pilot and the merged examples share the first section in both languages. */
+.pilot-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.03fr);
+  gap: clamp(32px, 5vw, 72px);
+  padding-block: clamp(36px, 4vw, 64px);
+}
+.pilot-hero .text-link, .pr-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--cyan);
+  font-size: .9375rem;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.pilot-hero .actions { gap: 8px 22px; }
+.merged-work {
+  padding: 0 clamp(18px, 2.2vw, 32px);
+  border: 1px solid #34505b;
+  border-radius: 5px;
+  background: #10232b;
+  box-shadow: 10px 10px 0 #0b1b22;
+}
+.merged-work h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 20px;
+  font-size: .75rem;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: #b7e7d2;
+}
+.merged-work h2 svg { flex: none; }
+.merged-work article {
+  border-top: 1px solid #34505b;
+  padding: 18px 0 6px;
+}
+.merged-work h3 {
+  font-size: clamp(1.125rem, 1.65vw, 1.375rem);
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.merged-work p {
+  margin-top: 7px;
+  font-size: .9375rem;
+  color: #c3d1d6;
+  line-height: 1.5;
+}
+.pr-links { display: flex; flex-wrap: wrap; column-gap: 22px; }
+.pr-links a { gap: 6px; font-size: .875rem; font-weight: 600; }
+.pr-links a:hover, .pilot-hero .text-link:hover { color: white; }
+.contact-section .pilot-example {
+  margin-block: 18px;
+  padding-inline-start: 16px;
+  border-inline-start: 2px solid var(--cyan);
+  color: #d7e9ef;
+}
+@media (max-width: 760px) {
+  .pilot-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .pilot-hero .actions { margin-top: 20px; }
+  .merged-work { box-shadow: 5px 5px 0 #0b1b22; }
+  .merged-work h2 { font-size: .7rem; }
+  .merged-work p { font-size: 1rem; }
+}
+.project-prs { padding-bottom: 14px; }
+.project-prs h2 { text-transform: uppercase; color: #b7e7d2; }
+@media (max-width: 600px) {
+  html.pilot-page { scroll-padding-top: 16px; }
+  .pilot-page .site-header { position: static; }
+  .pilot-page .nav-wrap { row-gap: 4px; padding-block: 8px; }
+  .pilot-page .site-header nav { gap: 0 6px; }
+  .pilot-page .site-header nav a { padding-inline: 5px; }
+  .pilot-page .contact-section { padding-block: 28px 40px; }
+  .pilot-page .contact-section h2 { text-wrap: balance; }
+  .pilot-page .contact-section .button { margin-top: 20px; }
+  .project-prs .pr-links { column-gap: 14px; }
+}
