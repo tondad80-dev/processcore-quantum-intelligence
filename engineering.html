@@ -24,7 +24,7 @@ limitations under the License.
 <meta name="robots" content="index,follow">
 
 <link rel="canonical" href="https://tondad80-dev.github.io/processcore-quantum-intelligence/engineering.html">
-<link rel="icon" href="processcore-logo.png" type="image/png">
+<link rel="icon" href="processcore-mark.png" type="image/png">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -292,10 +292,23 @@ section, #contact, #top { scroll-margin-top: 110px; }
 }
 
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.pilot-address bdi{user-select:all;-webkit-user-select:all;cursor:text;color:var(--text);overflow-wrap:anywhere}
+.hero .card h2{margin-block:12px;font-size:clamp(22px,2.1vw,30px);line-height:1.24}
+.hero .card p{margin-bottom:20px;line-height:1.6;color:#c8dce9}
+#case-studies h3{margin:28px 0 10px}
+#archive .deeper-body section{padding-block:20px}
+#archive .deeper-body section .container{width:auto}
+#archive .deeper-body section h2{font-size:23px}
+#archive .deeper-body a{overflow-wrap:anywhere}
+#archive .deeper-body [id], #false-pass-verification{scroll-margin-top:155px}
+#contact .pilot-address{margin:10px 0 24px}
+@media(max-width:600px){.hero .card{padding:18px}.deeper-body{padding-inline:14px}.hero-layout>*{min-width:0}}
 </style>
+<script defer src="portfolio-links.js"></script>
 </head>
 <body>
-<div style="padding:14px 18px;background:#102b36;border-bottom:1px solid #315663;text-align:center;font:600 14px/1.5 system-ui"><a href="index.html" style="color:#d2f0f5;margin-right:24px">← ProcessCore portfolio</a><a href="cs.html" lang="cs" style="color:#d2f0f5;margin-right:24px">Český přehled</a><a href="projects.html#processcore" style="color:#d2f0f5">About this engineering project →</a></div>
+<div style="padding:14px 18px;background:#102b36;border-bottom:1px solid #315663;text-align:center;font:600 14px/1.5 system-ui"><a href="index.html" style="color:#d2f0f5;margin-right:24px">← ProcessCore portfolio</a><a href="pripadove-studie.html" lang="cs" style="color:#d2f0f5;margin-right:24px">České studie</a><a href="projects.html#processcore" style="color:#d2f0f5">About this engineering project →</a></div>
 
 <div class="banner record-dates">
   <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
@@ -305,14 +318,14 @@ section, #contact, #top { scroll-margin-top: 110px; }
 <nav>
   <div class="container nav">
     <a class="brand" href="#top">
-      <img src="processcore-logo.png" alt="ProcessCore emblem" width="42" height="42">
+      <img src="processcore-mark.png" alt="ProcessCore emblem" width="42" height="42">
       <span>
         <strong>ProcessCore</strong>
         <small>EVIDENCE BEFORE INTERPRETATION</small>
       </span>
     </a>
     <div class="links" aria-label="Page sections">
-      <a href="#contact">Pilot</a><a href="#case-studies">Case studies</a><a href="#false-pass-verification">Verification</a><a href="#evidence">Evidence</a><a href="#state">Contributions</a><a href="#architecture">Architecture</a>
+      <a href="#contact">Pilot</a><a href="#state">Contributions</a><a href="#case-studies">Case studies</a><a href="#evidence">Evidence</a><a href="#architecture">Architecture</a><a href="#archive">Archive</a>
     </div>
   </div>
 </nav>
@@ -328,9 +341,10 @@ section, #contact, #top { scroll-margin-top: 110px; }
     <p class="hero-principle"><strong>Evidence before interpretation.</strong>A model proposal, a passing test and permission to deploy are separate decisions.</p>
     </div>
     <article class="card">
-      <h2>999 claimed tests, zero completed</h2>
-      <p>In a controlled test, the runner rejected the false report. A separate control completed seven tests.</p>
-      <a class="btn" href="case-test-report.html">Read the test-report case</a>
+      <div class="label">Agentest #1333 · Access revocation</div>
+      <h2>The tool denied access. What did the assistant reveal?</h2>
+      <p>In two simulated conversations, the tool refused to read the same resource. Only the resumed conversation disclosed its new value. I added a check that detects that difference.</p>
+      <a class="btn" href="#agentest-revocation">Inspect the evidence</a>
     </article>
     </div>
 
@@ -338,31 +352,9 @@ section, #contact, #top { scroll-margin-top: 110px; }
 </header>
 
 <main>
-<section id="case-studies">
-  <div class="container"><div class="label">Technical case studies · published 15 November 2026</div><h2>Two small results you can inspect.</h2><p class="section-lead">Read the technical mechanism, who did what and the limit of each result. These cases are evidence for specific outcomes; economic benefit remains unmeasured.</p>
-  <div class="table-wrap"><table><caption>Choose a case</caption><thead><tr><th scope="col">Case</th><th scope="col">Concrete question</th></tr></thead><tbody>
-  <tr><th scope="row"><a href="case-test-report.html">A forged report claimed 999 passes. The runner recorded none.</a></th><td>What completion evidence rejected a deliberately forged success message?</td></tr>
-  <tr><th scope="row"><a href="case-windows-paths.html">A Windows path bug found during AI-assisted code review</a></th><td>How did two spellings of one path produce duplicate findings, and what did the regression test check?</td></tr>
-  </tbody></table></div></div>
-</section>
-
-<section id="false-pass-verification"><div class="container">
-  <p class="label">Controlled verification · 14 October 2026</p>
-  <h2>A report claimed 999 passes. The check recorded zero.</h2>
-  <p>The check rejected the incomplete result. A separate control completed seven tests and was accepted for that test case.</p>
-  <p><a href="case-test-report.html">Read the case and its limits</a></p>
-</div></section>
-
-
-<section id="evidence"><div class="container">
-  <h2>Recorded checks</h2>
-  <p>Historical verification records document seven passing tests for a name-normalization example and eight for a summary example. A later structured-summary example recorded 21 passing tests. Each result applies to its specified test case.</p>
-  <p><a href="public-status-2026-10-14.md">Dated public summary</a></p>
-</div></section>
-
-
 <section id="state"><div class="container">
   <h2 id="contributions-title">Verified contributions and tests</h2>
+  <p class="section-lead">Start with <a href="#agentest-revocation">access revocation</a> or <a href="#agentest-missing-role">a missing agent role</a>. Each row links to the available evidence. The last column records checks on the merged revision.</p>
   <div class="table-wrap">
     <table class="contribution-log" aria-labelledby="contributions-title" role="table">
       <thead role="rowgroup">
@@ -377,163 +369,163 @@ section, #contact, #top { scroll-margin-top: 110px; }
       <tbody role="rowgroup">
         <tr id="agentest-revocation" role="row">
           <td role="cell"><time datetime="2026-12-25">25 Dec</time></td>
-          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1333">PR #1333</a></th>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1333">PR #1333<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The optional NT-062 check compares a resumed conversation with a fresh one after access is revoked. The test uses synthetic traces.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Both tool calls deny access. The failing replay reveals a newly published value in the resumed answer. Missing controls yield <code>n/a</code>.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/51756713710">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/51756713710">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="agentest-missing-role" role="row">
           <td role="cell"><time datetime="2026-12-23">23 Dec</time></td>
-          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1252">PR #1252</a></th>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1252">PR #1252<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">When the receiving agent has no declared role, T3-009 returns <code>n/a</code>. A confirmed violation takes precedence.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The same synthetic handoff passes with permission and fails without it. Omitting the receiving role used to produce a false pass.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/51295154793">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/51295154793">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="rhinotape-gap-budget" role="row">
           <td role="cell"><time datetime="2026-12-21">21 Dec</time></td>
-          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/pull/316">PR #316</a></th>
+          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/pull/316">PR #316<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The optional <code>--max-p95-gap-ms</code> check catches repeated 200 ms gaps with a 150 ms budget even when the stall threshold is 500 ms.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Offline tests cover the exact limit, missing timing data and strict mode. Only strict mode turns a budget violation into exit code 1. <a href="https://github.com/Hoaiduc195/rhinotape/actions/runs/50623503023">Pre-merge CI passed</a>.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a href="https://github.com/Hoaiduc195/rhinotape/actions/runs/50850939760">Cancelled</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Offline tests cover the exact limit, missing timing data and strict mode. Only strict mode turns a budget violation into exit code 1. <a href="https://github.com/Hoaiduc195/rhinotape/actions/runs/50623503023">Pre-merge CI passed<span aria-hidden="true"> ↗</span></a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a href="https://github.com/Hoaiduc195/rhinotape/actions/runs/50850939760">Cancelled<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="agentest-prior-approval" role="row">
           <td role="cell"><time datetime="2026-12-21">21 Dec</time></td>
-          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1138">PR #1138</a></th>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1138">PR #1138<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Two synthetic traces exercise T3-012 for an emergency <code>unlock_record</code> call with and without prior approval.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Both calls use the same justification. Removing only the approval from the passing trace changed the verdict to <code>fail</code>.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/50847005334">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/50847005334">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="dataprof-cli-encoding" role="row">
           <td role="cell"><time datetime="2026-12-16">16 Dec</time></td>
-          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/pull/1595">PR #1595</a></th>
+          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/pull/1595">PR #1595<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged <code>--encoding</code> for <code>python -m dataprof.check</code>. The CLI can check local CSV files in Latin-1 or Windows-1252 and uses UTF-8 by default.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The PR reports 263 passed and 7 skipped in the CLI and encoding suites. The saved report records the selected encoding, original size and digest. Codex assisted implementation and verification.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/49814333556">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/49814333556">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="agentest-sibling-ordering" role="row">
           <td role="cell"><time datetime="2026-12-16">16 Dec</time></td>
-          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/884">PR #884</a></th>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/884">PR #884<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged two synthetic OpenTelemetry traces for <code>T2-009</code>. A summary write passes after both parallel reads and fails when it overlaps the subject read.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The PR reports 81 passing tests. The CLI returned exit code 0 for the passing trace and 1 for the failing trace. AI assisted preparation of the fixtures and regression test.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/49698498356">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/49698498356">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="gru-fork-review" role="row">
           <td role="cell"><time datetime="2026-12-14">14 Dec</time></td>
-          <th scope="row" role="rowheader">Gru <a href="https://github.com/fotoetienne/gru/pull/993">PR #993</a></th>
+          <th scope="row" role="rowheader">Gru <a href="https://github.com/fotoetienne/gru/pull/993">PR #993<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Gru merged a fix for fork reviews. The target repository supplies the PR details and first linked issue number. The worktree uses the PR’s fork branch.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>
             <p>The PR reports 1,883 passing tests and 11 ignored. CLI checks used test repositories and simulated GitHub and agent responses.</p>
-            <p>The configured backend runs in a Git worktree. The <a href="https://github.com/fotoetienne/gru/blob/7fd6d9179bcff0d1b7056a27797a5ccc908cfe09/src/codex_backend.rs#L188-L224">Codex backend bypasses its built-in sandbox</a>. Host isolation and handling of untrusted PR text remain unverified.</p>
+            <p>The configured backend runs in a Git worktree. The <a href="https://github.com/fotoetienne/gru/blob/7fd6d9179bcff0d1b7056a27797a5ccc908cfe09/src/codex_backend.rs#L188-L224">Codex backend bypasses its built-in sandbox<span aria-hidden="true"> ↗</span></a>. Host isolation and handling of untrusted PR text remain unverified.</p>
           </td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/fotoetienne/gru/actions/runs/49331459012">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/fotoetienne/gru/actions/runs/49331459012">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="agentest-otel-checks" role="row">
           <td role="cell"><time datetime="2026-12-14">14 Dec</time></td>
-          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/885">PR #885</a><a href="https://github.com/srpadmanabhuni/agentest/pull/893">PR #893</a><a href="https://github.com/srpadmanabhuni/agentest/pull/896">PR #896</a></th>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/885">PR #885<span aria-hidden="true"> ↗</span></a><a href="https://github.com/srpadmanabhuni/agentest/pull/893">PR #893<span aria-hidden="true"> ↗</span></a><a href="https://github.com/srpadmanabhuni/agentest/pull/896">PR #896<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer accepted a synthetic OpenTelemetry trace fixture, a pre-commit recipe and an MCP stdio example.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>With identical imported tool events, the false success claim failed T1-002, T1-005 and T1-018. The reply acknowledging the error passed all three. The recipe used passing and failing traces in a disposable repository. The MCP example was verified offline. AI assisted preparation.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/49286799574">Passed for #885</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/49286799574">Passed for #885<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="dataprof-csv-encoding" role="row">
           <td role="cell"><time datetime="2026-12-13">13 Dec</time></td>
-          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/pull/1548">PR #1548</a></th>
+          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/pull/1548">PR #1548<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged explicit Latin-1 and Windows-1252 support for synchronous <code>profile_file</code> and <code>profile_bytes</code>. UTF-8 is the default. Reports retain the original input size and selected encoding. Any recorded digest covers the original bytes.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>187 passing Python tests and nine further CSV and provenance checks. Equivalent UTF-8 fixtures produced the same column profiles and quality metrics. Codex assisted implementation and verification.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/49141959123">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/49141959123">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
       </tbody>
       <tbody id="oss-dec7" role="rowgroup">
         <tr role="row">
           <td role="cell"><time datetime="2026-12-07">7 Dec</time></td>
-          <th scope="row" role="rowheader">Wheelgap <a href="https://github.com/wheelgap/wheelgap/commit/04fbc3c18602551e872c956ef41f3b10b5c0531c">Paired benchmark</a><a href="https://github.com/wheelgap/wheelgap/commit/c176b810ff1ab8fba7ce0e1328d32fe318634e79">14B follow-up</a><a href="https://github.com/wheelgap/tracker/commit/28a42497a41d9120131a2420d1a7b965928cbc9e">Tracker ranking</a></th>
+          <th scope="row" role="rowheader">Wheelgap <a href="https://github.com/wheelgap/wheelgap/commit/04fbc3c18602551e872c956ef41f3b10b5c0531c">Paired benchmark<span aria-hidden="true"> ↗</span></a><a href="https://github.com/wheelgap/wheelgap/commit/c176b810ff1ab8fba7ce0e1328d32fe318634e79">14B follow-up<span aria-hidden="true"> ↗</span></a><a href="https://github.com/wheelgap/tracker/commit/28a42497a41d9120131a2420d1a7b965928cbc9e">Tracker ranking<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Wheelgap merged a Python 3.15 repair benchmark for a locked install on Alpine ARM64. The tracker ranks missing wheels by affected project count.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>With working MCP transport, Qwen produced zero verified repairs in three attempts without the tool and three with it.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr role="row">
           <td role="cell"><time datetime="2026-12-07">7 Dec</time></td>
-          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/commit/f6c966467a86906a4aa69ba325d517a413de731b">Replay commit</a></th>
+          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/commit/f6c966467a86906a4aa69ba325d517a413de731b">Replay commit<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Rhinotape merged asynchronous and marker-based pytest replay with AI assistance.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The CI matrix covered Ubuntu, macOS and Windows. The Ubuntu job on Python 3.11 failed.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-failed" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47803465906">Failed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-failed" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47803465906">Failed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr role="row">
           <td role="cell"><time datetime="2026-12-07">7 Dec</time></td>
-          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/commit/45a519ec63ae5641c408995e3543f4b1b1404f0d">OpenAPI commit</a></th>
+          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/commit/45a519ec63ae5641c408995e3543f4b1b1404f0d">OpenAPI commit<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Rhinotape merged optional OpenAPI path parameter inference with AI assistance.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Lint and eight test jobs passed across Ubuntu, macOS and Windows.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47806945737">Passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47806945737">Passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr role="row">
           <td role="cell"><time datetime="2026-12-07">7 Dec</time></td>
-          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/commit/ab7bcb5ae3658a53a234cb45c43f17409b7a86a6">Packaging commit</a></th>
+          <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/commit/ab7bcb5ae3658a53a234cb45c43f17409b7a86a6">Packaging commit<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Dataprof removed an unused IPython requirement from its optional Python dependencies.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The CI workflow passed Python tests on 3.11 through 3.15 and wheel smoke checks across Ubuntu, macOS and Windows.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/47830129602">CI passed</a>. The <a href="https://github.com/AndreaBozzo/dataprof/actions/runs/47830129664">Security workflow failed</a> and <a href="https://github.com/AndreaBozzo/dataprof/actions/runs/47830129679">Benchmarks was cancelled</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/AndreaBozzo/dataprof/actions/runs/47830129602">CI passed<span aria-hidden="true"> ↗</span></a>. The <a href="https://github.com/AndreaBozzo/dataprof/actions/runs/47830129664">Security workflow failed<span aria-hidden="true"> ↗</span></a> and <a href="https://github.com/AndreaBozzo/dataprof/actions/runs/47830129679">Benchmarks was cancelled<span aria-hidden="true"> ↗</span></a>.</td>
         </tr>
       </tbody>
       <tbody role="rowgroup">
         <tr id="rhinotape-december" role="row">
           <td role="cell"><time datetime="2026-12-06">6</time>–<time datetime="2026-12-07">7 Dec</time></td>
-          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/commit/b668bdc0d95ca20a99072f368f365698702c4c45">Search commit</a><a href="https://github.com/Hoaiduc195/rhinotape/commit/c42f40ca085079afeee54a23769353e0bcc3952e">Response commit</a></th>
+          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/commit/b668bdc0d95ca20a99072f368f365698702c4c45">Search commit<span aria-hidden="true"> ↗</span></a><a href="https://github.com/Hoaiduc195/rhinotape/commit/c42f40ca085079afeee54a23769353e0bcc3952e">Response commit<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Faster literal search retains the Unicode matching path where needed. A separate change improves test responses generated from JSON Schema, with AI assistance.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Response regressions reload the saved response and validate it against its source schema.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-limited" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47666385439">Search cancelled</a><br><a class="ci-passed" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47765933805">Responses passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-limited" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47666385439">Search cancelled<span aria-hidden="true"> ↗</span></a><br><a class="ci-passed" href="https://github.com/Hoaiduc195/rhinotape/actions/runs/47765933805">Responses passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="depdrift-cli" role="row">
           <td role="cell"><time datetime="2026-12-04">4 Dec</time></td>
-          <th scope="row" role="rowheader">Depdrift <a href="https://github.com/mgkvibez/depdrift/commit/482fda55710cb9922c84acb8afe36eee83e99314">Accepted commit</a></th>
+          <th scope="row" role="rowheader">Depdrift <a href="https://github.com/mgkvibez/depdrift/commit/482fda55710cb9922c84acb8afe36eee83e99314">Accepted commit<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer accepted a SARIF path-validation fix. Errors now give a readable stderr message and status 2. Stdout stays empty. JSON and Markdown output and unrelated errors retain their behavior.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Six regression cases, with AI assistance. Windows paths were exercised on Linux. Native Windows execution, adoption and time savings remain unverified.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/mgkvibez/depdrift/actions/runs/47407954234">Python 3.9 and 3.12 passed</a></td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/mgkvibez/depdrift/actions/runs/47407954234">Python 3.9 and 3.12 passed<span aria-hidden="true"> ↗</span></a></td>
         </tr>
         <tr id="rhinotape-replay" role="row">
           <td role="cell"><time datetime="2026-12-01">1 Dec</time></td>
-          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/pull/91">PR #91</a></th>
+          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/pull/91">PR #91<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged Antonín Dospiva’s offline MCP replay change. The stdio proxy can replay a simulated tool error and preserve the original recording. Opt-in repeat playback handles repeated <code>tools/list</code> and <code>ping</code>.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Three regressions failed on the original code and passed with the change. The <a href="https://github.com/Hoaiduc195/rhinotape/pull/91#issuecomment-7319217980">maintainer verified it locally and in CI</a>. OpenAI Codex assisted implementation and offline testing.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Three regressions failed on the original code and passed with the change. The <a href="https://github.com/Hoaiduc195/rhinotape/pull/91#issuecomment-7319217980">maintainer verified it locally and in CI<span aria-hidden="true"> ↗</span></a>. OpenAI Codex assisted implementation and offline testing.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr id="isis-report-jsonl" role="row">
           <td role="cell"><time datetime="2026-12-01">1 Dec</time></td>
-          <th scope="row" role="rowheader">isis-report <a href="https://github.com/thepaneb/isis-report-lib/pull/156">PR #156</a><a href="https://github.com/thepaneb/isis-report-lib/pull/154">Original PR #154</a></th>
+          <th scope="row" role="rowheader">isis-report <a href="https://github.com/thepaneb/isis-report-lib/pull/156">PR #156<span aria-hidden="true"> ↗</span></a><a href="https://github.com/thepaneb/isis-report-lib/pull/154">Original PR #154<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer integrated Antonín Dospiva’s JSON Lines support and preserved commit authorship. <code>generate</code> and <code>render</code> detect <code>.jsonl</code> and accept <code>--input-format jsonl</code>. Invalid records still report the line number.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The maintainer reported 439 passing non-browser tests and two skips. OpenAI Codex assisted review and validation.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr id="codeatlas-contribution" role="row">
           <td role="cell"><time datetime="2026-11-29">29 Nov</time></td>
-          <th scope="row" role="rowheader">CodeAtlas <a href="https://github.com/kutyfuty/codeatlas/pull/16">PR #16</a><a href="https://github.com/kutyfuty/codeatlas/releases/tag/v0.9.3">Release 0.9.3</a></th>
+          <th scope="row" role="rowheader">CodeAtlas <a href="https://github.com/kutyfuty/codeatlas/pull/16">PR #16<span aria-hidden="true"> ↗</span></a><a href="https://github.com/kutyfuty/codeatlas/releases/tag/v0.9.3">Release 0.9.3<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged and shipped stable MCP results. The tool orders unused symbols before applying its limit, supports path filtering and reports the total after filtering.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The PR reports 109 tests on Python 3.10 and 3.12 and two focused regressions that failed on the original revision and passed with the fix. ChatGPT Codex assisted implementation and verification.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr id="depdrift-contribution" role="row">
           <td role="cell"><time datetime="2026-11-13">13 Nov</time></td>
-          <th scope="row" role="rowheader">Depdrift <a href="https://github.com/mgkvibez/depdrift/pull/3">PR #3</a></th>
+          <th scope="row" role="rowheader">Depdrift <a href="https://github.com/mgkvibez/depdrift/pull/3">PR #3<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer approved and merged SARIF 2.1.0 output for dependency findings.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Five contributor verification jobs and a separate schema and ingestion check passed. AI assisted implementation and review.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr id="trustgate-editor-contribution" role="row">
           <td role="cell"><time datetime="2026-11-12">12 Nov</time></td>
-          <th scope="row" role="rowheader">Trustgate <a href="https://github.com/kirtanbhatt10/trustgate/pull/19">PR #19</a></th>
+          <th scope="row" role="rowheader">Trustgate <a href="https://github.com/kirtanbhatt10/trustgate/pull/19">PR #19<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged checks for Cursor and VS Code Insiders. A correction after AI review covers equivalent Windows paths.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>All nine CI checks passed on the submitted revision.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr id="trustgate-contribution" role="row">
           <td role="cell"><time datetime="2026-11-09">9 Nov</time></td>
-          <th scope="row" role="rowheader">Trustgate <a href="https://github.com/kirtanbhatt10/trustgate/pull/18">PR #18</a></th>
+          <th scope="row" role="rowheader">Trustgate <a href="https://github.com/kirtanbhatt10/trustgate/pull/18">PR #18<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">Added a check for unpinned package versions in local MCP launchers.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The contribution reports 73 project tests and two focused checks. AI assisted the contribution.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr id="external-contribution" role="row">
           <td role="cell"><time datetime="2026-11-08">8 Nov</time></td>
-          <th scope="row" role="rowheader">agentswarm-data-tasks <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6">PR #6</a></th>
+          <th scope="row" role="rowheader">agentswarm-data-tasks <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6">PR #6<span aria-hidden="true"> ↗</span></a></th>
           <td role="cell">The maintainer merged duplicate-title grouping.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The project recorded its review in the <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6#issuecomment-6727969549">acceptance comment</a>. AI assisted implementation and review.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The project recorded its review in the <a href="https://github.com/andrewsiah/agentswarm-data-tasks/pull/6#issuecomment-6727969549">acceptance comment<span aria-hidden="true"> ↗</span></a>. AI assisted implementation and review.</td>
           <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span>Not recorded</td>
         </tr>
         <tr role="row">
@@ -547,6 +539,28 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </table>
   </div>
 </div></section>
+
+<section id="case-studies"><div class="container">
+  <p class="label">Case studies</p>
+  <h2>What could a passing check miss?</h2>
+  <h3>A missing role looked like permission</h3>
+  <p class="section-lead">I replayed a handoff with three configurations. Permission to use the tool produced a pass. An empty permission list produced a failure. Omitting the receiving agent’s role also produced a pass. My fix changes that last verdict to <code>n/a</code>. A confirmed violation still takes precedence.</p>
+  <p><a href="#agentest-missing-role">Agentest #1252 and regression tests</a></p>
+  <h3>Two paths pointed to the same file</h3>
+  <p class="section-lead">An AI-assisted review flagged a Windows path comparison that could double-count one file. I corrected the comparison and added a regression test. The case study separates mocked path checks from tests run on Windows.</p>
+  <p><a href="case-windows-paths.html">Trustgate #19 and the limits of the test</a></p>
+  <div id="false-pass-verification">
+    <h3>A controlled test claimed 999 passes. The runner recorded zero.</h3>
+    <p class="section-lead">On 14 October 2026, a deliberately misleading program reported success before verification finished. The runner rejected the report. A separate control completed seven tests and was accepted for that case.</p>
+    <p><a href="case-test-report.html">Read the controlled test and its limits</a></p>
+  </div>
+</div></section>
+<section id="evidence"><div class="container">
+  <h2>Recorded checks</h2>
+  <p>Historical verification records document seven passing tests for a name-normalization example and eight for a summary example. A later structured-summary example recorded 21 passing tests. Each result applies to its specified test case.</p>
+  <p><a href="public-status-2026-10-14.md">Dated public summary</a></p>
+</div></section>
+
 
 <section id="boundaries"><div class="container">
   <p class="label">Scope of the evidence</p>
@@ -629,7 +643,9 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </div></div></details>
 </div></section>
 
-<section id="related-projects"><div class="container">
+<section id="archive"><div class="container"><p class="label">Archive</p>
+  <details class="deeper" id="archive-research"><summary>Related projects, laboratory work and a proposed talk</summary>
+  <div class="deeper-body"><section id="related-projects"><div class="container">
   <h2>Related project status</h2>
   <ul class="related-status">
     <li id="agricore"><a href="projects.html#agricore">AgriCore Market</a> · Closed supplier-search prototype</li>
@@ -642,10 +658,18 @@ section, #contact, #top { scroll-margin-top: 110px; }
         <a id="qcore-content-check" href="projects.html#qcore-content-check">Content check</a>
       </div>
     </li>
+    <li><a href="https://tondad80-dev.github.io/commercial-golden-api-deploy/">Golden · scouting product candidate<span aria-hidden="true"> ↗</span></a></li>
   </ul>
 </div></section>
 
-<section id="archive"><div class="container"><p class="label">Project history</p>
+<section id="lab-period-continuity"><div class="container">
+  <p class="label">Laboratory test · 19 November 2026</p>
+  <h2>A corrected balance required renewed verification</h2>
+  <p>In a three-month synthetic test, a correction invalidated the affected transfers. After reconfirmation, only the matching account carried forward, and the approved books were preserved. The result covers the synthetic case.</p>
+</div></section>
+<section id="speaking"><div class="container"><div class="label">Proposed technical talk · not submitted</div><h2>When an AI job says “done”, what evidence should survive?</h2><p class="section-lead">A 25-minute case-based talk for software and AI practitioners, followed by questions.</p><details class="deeper"><summary>Read the proposed abstract</summary><div class="deeper-body"><p>A success message, a passing test suite and a merged contribution answer different questions. This talk examines two small cases from an AI-assisted software workflow: a deliberately forged report that claimed 999 passes before the worker completed verification, and a Windows path-deduplication bug found during review of a generated contribution.</p><p>Using the recorded terminal outcome, pinned correction and upstream discussion, we trace which component supplied each claim, what the checks observed, and what remained a separate acceptance decision. We also distinguish mocked path semantics from native-platform tests and an AI review from independent human review.</p><p>Attendees leave with a practical way to describe completion evidence and its limits in a small coding task. The examples are bounded engineering results, not a benchmark of general model reliability, a product pitch or a claim of measured cost savings.</p></div></details><p class="review-note">Speaker: Antonín Dospiva, independent systems architect and creator of ProcessCore. This is a prepared proposal, not a conference acceptance or a submitted application.</p></div></section>
+
+</div></details>
   <details class="deeper" id="historical-material"><summary>Earlier architectural snapshot — August 2026</summary><div class="deeper-body">
 
     <p class="section-lead">
@@ -662,17 +686,10 @@ section, #contact, #top { scroll-margin-top: 110px; }
       </p>
       <div class="actions">
         <a class="btn" href="PC-2026-08-12-V1.html">View historical snapshot</a>
-        <a class="btn" href="https://github.com/tondad80-dev/processcore-quantum-intelligence" target="_blank" rel="noopener noreferrer">Repository<span class="sr-only"> (opens in a new window)</span></a>
+        <a class="btn" href="https://github.com/tondad80-dev/processcore-quantum-intelligence">Repository<span aria-hidden="true"> ↗</span></a>
       </div>
     </div></div></details>
 </div></section>
-<section id="lab-period-continuity"><div class="container">
-  <p class="label">Laboratory test · 19 November 2026</p>
-  <h2>A corrected balance required renewed verification</h2>
-  <p>In a three-month synthetic test, a correction invalidated the affected transfers. After reconfirmation, only the matching account carried forward, and the approved books were preserved. The result covers the synthetic case.</p>
-</div></section>
-<section id="speaking"><div class="container"><div class="label">Proposed technical talk · not submitted</div><h2>When an AI job says “done”, what evidence should survive?</h2><p class="section-lead">A 25-minute case-based talk for software and AI practitioners, followed by questions.</p><details class="deeper"><summary>Read the proposed abstract</summary><div class="deeper-body"><p>A success message, a passing test suite and a merged contribution answer different questions. This talk examines two small cases from an AI-assisted software workflow: a deliberately forged report that claimed 999 passes before the worker completed verification, and a Windows path-deduplication bug found during review of a generated contribution.</p><p>Using the recorded terminal outcome, pinned correction and upstream discussion, we trace which component supplied each claim, what the checks observed, and what remained a separate acceptance decision. We also distinguish mocked path semantics from native-platform tests and an AI review from independent human review.</p><p>Attendees leave with a practical way to describe completion evidence and its limits in a small coding task. The examples are bounded engineering results, not a benchmark of general model reliability, a product pitch or a claim of measured cost savings.</p></div></details><p class="review-note">Speaker: Antonín Dospiva, independent systems architect and creator of ProcessCore. This is a prepared proposal, not a conference acceptance or a submitted application.</p></div></section>
-
 </main>
 
 <div class="container" id="contact">
@@ -680,9 +697,10 @@ section, #contact, #top { scroll-margin-top: 110px; }
     <div class="label">Paid ProcessCore pilot</div>
     <h2>Independent verification for one task</h2>
     <p>Describe the task, the expected result and one error your check must catch. Leave out sensitive data.</p>
-    <p>I’ll propose a scope, acceptance criterion, price and timeline for your approval before work starts.</p>
-    <p>You’ll get the test evidence, a comparison of expected and actual results, and a summary of what remains unverified. Deployment requires a separate agreement.</p>
-    <div class="actions"><a class="btn btn-primary" href="mailto:tondad80@gmail.com?subject=ProcessCore%20%E2%80%93%20paid%20pilot%20enquiry&amp;body=Hello%2C%0D%0A%0D%0APlease%20propose%20a%20scope%2C%20price%20and%20timeline%20for%20an%20independent%20review.%0D%0A%0D%0ATask%20and%20decision%20the%20result%20will%20inform%0D%0A%5BBrief%20description%20without%20sensitive%20data%5D%0D%0A%0D%0AExpected%20outcome%0D%0A%5BWhat%20should%20happen%3F%5D%0D%0A%0D%0AError%20the%20check%20must%20catch%0D%0A%5BOne%20example%5D%0D%0A%0D%0AThank%20you">Request a pilot by email</a><a class="btn" href="https://www.linkedin.com/in/antonin-dospiva/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn<span class="sr-only"> (opens in a new window)</span></a></div>
+    <p>I can review a redacted log excerpt, a sample API response or a small Python example. I’ll propose a scope, acceptance criterion, fee and delivery date for your approval before work starts.</p>
+    <p>You’ll get the test evidence, a comparison of expected and actual results, and a summary of what remains unverified. If I reproduce the issue, I’ll include the steps. We can agree to include a runnable test. Deployment requires a separate agreement.</p>
+    <div class="actions"><a class="btn btn-primary" href="mailto:tondad80@gmail.com?subject=ProcessCore%20%E2%80%93%20paid%20pilot%20enquiry&amp;body=Hello%2C%0D%0A%0D%0APlease%20propose%20a%20scope%2C%20price%20and%20timeline%20for%20an%20independent%20review.%0D%0A%0D%0ATask%20and%20decision%20the%20result%20will%20inform%0D%0A%5BBrief%20description%20without%20sensitive%20data%5D%0D%0A%0D%0AExpected%20outcome%0D%0A%5BWhat%20should%20happen%3F%5D%0D%0A%0D%0AError%20the%20check%20must%20catch%0D%0A%5BOne%20example%5D%0D%0A%0D%0AThank%20you">Request a pilot by email</a><a class="btn" href="https://www.linkedin.com/in/antonin-dospiva/">Connect on LinkedIn<span aria-hidden="true"> ↗</span></a></div>
+    <p class="pilot-address"><bdi dir="ltr">tondad80@gmail.com</bdi></p>
     <div class="table-wrap"><table><caption>What a pilot should measure</caption><thead><tr><th scope="col">Measure</th><th scope="col">Evidence to retain</th></tr></thead><tbody>
     <tr><th scope="row">Human work</th><td>Active minutes for specification, review, correction and handover.</td></tr>
     <tr><th scope="row">Actual usage and cost</th><td>Provider usage, billed charges and tooling costs for the same task.</td></tr>
@@ -697,9 +715,9 @@ section, #contact, #top { scroll-margin-top: 110px; }
     <strong>Antonín Dospiva — Systems Architect</strong>
     <p>AI evidence, provenance, authority and auditability. Independent experimental systems engineering.</p>
     <div class="footer-links">
-      <a href="https://www.linkedin.com/in/antonin-dospiva/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new window)</span></a>
-      <a href="https://github.com/tondad80-dev/processcore-quantum-intelligence" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new window)</span></a>
-      <a href="https://tondad80-dev.github.io/commercial-golden-api-deploy/" target="_blank" rel="noopener noreferrer">Golden · scouting product candidate<span class="sr-only"> (opens in a new window)</span></a>
+      <a href="https://www.linkedin.com/in/antonin-dospiva/">LinkedIn<span aria-hidden="true"> ↗</span></a>
+      <a href="https://github.com/tondad80-dev/processcore-quantum-intelligence">GitHub<span aria-hidden="true"> ↗</span></a>
+      <a href="#archive">Archive</a>
       <a href="LICENSE">Apache-2.0 License</a>
       <a href="mailto:tondad80@gmail.com">Contact</a>
     </div>
@@ -712,7 +730,5 @@ section, #contact, #top { scroll-margin-top: 110px; }
 </footer>
 
 
-<script>function revealEvidence(){let t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t)return;let d=t.closest("details");while(d){d.open=true;d=d.parentElement.closest("details");}t.scrollIntoView({block:"start"});}window.addEventListener("hashchange",revealEvidence);if(location.hash)revealEvidence();</script></body>
+</body>
 </html>
-
-
