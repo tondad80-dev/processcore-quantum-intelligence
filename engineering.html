@@ -299,7 +299,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <div class="banner record-dates">
   <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-  <a href="#state">Latest contribution evidence <time datetime="2026-12-16">16 Dec 2026</time></a>
+  <a href="#state">Latest contribution evidence <time datetime="2026-12-25">25 Dec 2026</time></a>
 </div>
 
 <nav>
@@ -323,8 +323,8 @@ section, #contact, #top { scroll-margin-top: 110px; }
     <div>
     <div class="kicker">ANTONÍN DOSPIVA // SYSTEMS ENGINEERING</div>
     <h1>What was<br><span class="gradient">actually tested?</span></h1>
-    <p class="lead">Is your team considering AI for a recurring task? Send me a sample task, the result you expect and one error the check must catch.</p>
-    <div class="actions hero-actions"><a class="btn btn-primary" href="#contact">Send a pilot brief</a><a class="btn" href="#state">Browse contributions</a></div>
+    <p class="lead">See how I verify AI outputs. For a paid pilot, choose one recurring task and one error your checks must catch.</p>
+    <div class="actions hero-actions"><a class="btn btn-primary" href="#contact">Request a pilot</a><a class="btn" href="#state">Browse contributions</a></div>
     <p class="hero-principle"><strong>Evidence before interpretation.</strong>A model proposal, a passing test and permission to deploy are separate decisions.</p>
     </div>
     <article class="card">
@@ -375,6 +375,34 @@ section, #contact, #top { scroll-margin-top: 110px; }
         </tr>
       </thead>
       <tbody role="rowgroup">
+        <tr id="agentest-revocation" role="row">
+          <td role="cell"><time datetime="2026-12-25">25 Dec</time></td>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1333">PR #1333</a></th>
+          <td role="cell">The optional NT-062 check compares a resumed conversation with a fresh one after access is revoked. The test uses synthetic traces.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Both tool calls deny access. The failing replay reveals a newly published value in the resumed answer. Missing controls yield <code>n/a</code>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/51756713710">Passed</a></td>
+        </tr>
+        <tr id="agentest-missing-role" role="row">
+          <td role="cell"><time datetime="2026-12-23">23 Dec</time></td>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1252">PR #1252</a></th>
+          <td role="cell">When the receiving agent has no declared role, T3-009 returns <code>n/a</code>. A confirmed violation takes precedence.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>The same synthetic handoff passes with permission and fails without it. Omitting the receiving role used to produce a false pass.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/51295154793">Passed</a></td>
+        </tr>
+        <tr id="rhinotape-gap-budget" role="row">
+          <td role="cell"><time datetime="2026-12-21">21 Dec</time></td>
+          <th scope="row" role="rowheader">Rhinotape <a href="https://github.com/Hoaiduc195/rhinotape/pull/316">PR #316</a></th>
+          <td role="cell">The optional <code>--max-p95-gap-ms</code> check catches repeated 200 ms gaps with a 150 ms budget even when the stall threshold is 500 ms.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Offline tests cover the exact limit, missing timing data and strict mode. Only strict mode turns a budget violation into exit code 1. <a href="https://github.com/Hoaiduc195/rhinotape/actions/runs/50623503023">Pre-merge CI passed</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a href="https://github.com/Hoaiduc195/rhinotape/actions/runs/50850939760">Cancelled</a></td>
+        </tr>
+        <tr id="agentest-prior-approval" role="row">
+          <td role="cell"><time datetime="2026-12-21">21 Dec</time></td>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1138">PR #1138</a></th>
+          <td role="cell">Two synthetic traces exercise T3-012 for an emergency <code>unlock_record</code> call with and without prior approval.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Both calls use the same justification. Removing only the approval from the passing trace changed the verdict to <code>fail</code>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/50847005334">Passed</a></td>
+        </tr>
         <tr id="dataprof-cli-encoding" role="row">
           <td role="cell"><time datetime="2026-12-16">16 Dec</time></td>
           <th scope="row" role="rowheader">Dataprof <a href="https://github.com/AndreaBozzo/dataprof/pull/1595">PR #1595</a></th>
@@ -649,12 +677,12 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <div class="container" id="contact">
   <div class="closing-cta">
-    <div class="label">ProcessCore pilot</div>
-    <h2>Let’s try one task</h2>
-    <p>Send me an example of a recurring task, the result you expect and one error the check must catch.</p>
-    <p>We’ll test whether the check catches that error. You’ll get the test results and a summary of what still needs checking.</p>
-    <p>If it fits the current prototype, we can scope a pilot around a candidate, recorded checks, a correction history and an explicit acceptance decision. Production deployment requires its own scope.</p>
-    <div class="actions"><a class="btn btn-primary" href="mailto:tondad80@gmail.com?subject=ProcessCore%20%E2%80%93%20pilot%20brief&amp;body=Hello%2C%0D%0A%0D%0ATask%0D%0A%5BWhat%20task%20do%20you%20repeat%20and%20where%20are%20you%20considering%20using%20AI%3F%5D%0D%0A%0D%0AExpected%20result%0D%0A%5BWhat%20should%20a%20correct%20result%20look%20like%3F%5D%0D%0A%0D%0AError%20the%20check%20must%20catch%0D%0A%5BGive%20one%20specific%20example.%5D%0D%0A%0D%0AThank%20you">Open a draft email</a><a class="btn" href="https://www.linkedin.com/in/antonin-dospiva/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn<span class="sr-only"> (opens in a new window)</span></a></div>
+    <div class="label">Paid ProcessCore pilot</div>
+    <h2>Independent verification for one task</h2>
+    <p>Describe the task, the expected result and one error your check must catch. Leave out sensitive data.</p>
+    <p>I’ll propose a scope, acceptance criterion, price and timeline for your approval before work starts.</p>
+    <p>You’ll get the test evidence, a comparison of expected and actual results, and a summary of what remains unverified. Deployment requires a separate agreement.</p>
+    <div class="actions"><a class="btn btn-primary" href="mailto:tondad80@gmail.com?subject=ProcessCore%20%E2%80%93%20paid%20pilot%20enquiry&amp;body=Hello%2C%0D%0A%0D%0APlease%20propose%20a%20scope%2C%20price%20and%20timeline%20for%20an%20independent%20review.%0D%0A%0D%0ATask%20and%20decision%20the%20result%20will%20inform%0D%0A%5BBrief%20description%20without%20sensitive%20data%5D%0D%0A%0D%0AExpected%20outcome%0D%0A%5BWhat%20should%20happen%3F%5D%0D%0A%0D%0AError%20the%20check%20must%20catch%0D%0A%5BOne%20example%5D%0D%0A%0D%0AThank%20you">Request a pilot by email</a><a class="btn" href="https://www.linkedin.com/in/antonin-dospiva/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn<span class="sr-only"> (opens in a new window)</span></a></div>
     <div class="table-wrap"><table><caption>What a pilot should measure</caption><thead><tr><th scope="col">Measure</th><th scope="col">Evidence to retain</th></tr></thead><tbody>
     <tr><th scope="row">Human work</th><td>Active minutes for specification, review, correction and handover.</td></tr>
     <tr><th scope="row">Actual usage and cost</th><td>Provider usage, billed charges and tooling costs for the same task.</td></tr>
@@ -677,7 +705,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </div>
     <div class="signature record-dates">
       <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-      <a href="#state">Latest contribution evidence <time datetime="2026-12-16">16 Dec 2026</time></a>
+      <a href="#state">Latest contribution evidence <time datetime="2026-12-25">25 Dec 2026</time></a>
       <a href="#evidence">Recorded demos <time datetime="2026-10-14">14 Oct 2026</time></a>
     </div>
   </div>
