@@ -367,6 +367,13 @@ section, #contact, #top { scroll-margin-top: 110px; }
         </tr>
       </thead>
       <tbody role="rowgroup">
+        <tr id="agentest-escalation-order" role="row">
+          <td role="cell"><time datetime="2026-12-27">27 Dec</time></td>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1501">PR #1501<span aria-hidden="true"> ↗</span></a></th>
+          <td role="cell">MA-013 previously counted an earlier escalation as a response to two later worker failures. The corrected check requires an escalation at or after the second failure.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Across 160 synthetic event sequences, verdicts that disagreed with the reference fell from 56 to zero. <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/52094989755">Pre-merge CI passed</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/52144740079">Passed</a></td>
+        </tr>
         <tr id="agentest-sensitive-argument" role="row">
           <td role="cell"><time datetime="2026-12-26">26 Dec</time></td>
           <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1440">PR #1440<span aria-hidden="true"> ↗</span></a></th>
