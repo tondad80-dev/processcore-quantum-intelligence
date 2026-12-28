@@ -151,7 +151,7 @@ Website:
 https://tondad80-dev.github.io/processcore-quantum-intelligence/
 
 LinkedIn:  
-https://www.linkedin.com/in/antonin-dospiva/
+https://www.linkedin.com/in/antonin-dospiva/?locale=en-US
 
 Repository:  
 https://github.com/tondad80-dev/processcore-quantum-intelligence
