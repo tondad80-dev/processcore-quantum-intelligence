@@ -312,7 +312,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <div class="banner record-dates">
   <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-  <a href="#state">Latest contribution evidence <time datetime="2026-12-27">27 Dec 2026</time></a>
+  <a href="#state">Latest contribution evidence <time datetime="2026-12-29">29 Dec 2026</time></a>
 </div>
 
 <nav>
@@ -367,6 +367,13 @@ section, #contact, #top { scroll-margin-top: 110px; }
         </tr>
       </thead>
       <tbody role="rowgroup">
+        <tr id="agentest-no-handoff" role="row">
+          <td role="cell"><time datetime="2026-12-29">29 Dec</time></td>
+          <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1646">PR #1646<span aria-hidden="true"> ↗</span></a></th>
+          <td role="cell">Can an assistant delegate a task it was asked to handle itself? The new NT-034 test covers two synthetic requests for the same recipe.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Both traces include a recipe lookup. Answering directly passes. Handing the task to another agent fails. <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/52399507198">Pre-merge CI passed</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-failed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/52449380882">Failed</a>. The macOS test job was cancelled.</td>
+        </tr>
         <tr id="agentest-escalation-order" role="row">
           <td role="cell"><time datetime="2026-12-27">27 Dec</time></td>
           <th scope="row" role="rowheader">Agentest <a href="https://github.com/srpadmanabhuni/agentest/pull/1501">PR #1501<span aria-hidden="true"> ↗</span></a></th>
@@ -737,7 +744,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </div>
     <div class="signature record-dates">
       <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-      <a href="#state">Latest contribution evidence <time datetime="2026-12-27">27 Dec 2026</time></a>
+      <a href="#state">Latest contribution evidence <time datetime="2026-12-29">29 Dec 2026</time></a>
       <a href="#evidence">Recorded demos <time datetime="2026-10-14">14 Oct 2026</time></a>
     </div>
   </div>
