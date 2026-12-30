@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-11-17T12:17:39.438Z",
+  "baseCommit": "7235ebe75f5c31554d8723d4c793f232adc4cf94",
+  "scope": "Public website presentation and targeted UI checks; no source-project runtime or acceptance change.",
+  "methodUses": [
+    {
+      "id": "staticky-web-predani",
+      "sourceVersion": "sha256:78d6479d79faa880838c0af0ffb02201c1dcb9c01965f7d2976ca8d4211112c7",
+      "asOf": "2026-11-17",
+      "indexFreshness": "MATCH",
+      "adaptation": "Existing GitHub Pages repository; preserve the same hosting, anchors, project boundaries and dated evidence. No new Site."
+    }
+  ],
+  "changes": [
+    "Replace 84 northeast arrow characters with decorative inline SVGs on the English/Czech home and project pages. The reviewed browser displayed missing-glyph boxes before the change.",
+    "Increase shared header navigation and language link target height to at least 44 CSS px, with wrapping and an adjusted anchor offset on narrow screens.",
+    "Make the existing main skip target focusable without adding a sequential tab stop on all six pages using portfolio.css.",
+    "Underline and colour inline links in project descriptions; version the changed shared stylesheet URL."
+  ],
+  "checks": {
+    "static": {
+      "status": "PASS",
+      "htmlFiles": 9,
+      "localReferences": 248,
+      "findings": [],
+      "externalOrEmbeddedReferencesSkipped": 131,
+      "publicationStatus": "NOT_VERIFIED_BY_OFFLINE_CHECK"
+    },
+    "preservation": "Compared all six changed HTML pages with baseCommit: all IDs, anchor attributes and inline script bodies are unchanged.",
+    "gitDiffCheck": "PASS",
+    "browser": {
+      "environment": "Chrome; managed preview of the selected GitHub source. Frame widths are CSS layout checks, not physical-device acceptance.",
+      "layout": [
+        {
+          "frameWidth": 390,
+          "language": "cs",
+          "clientWidth": 375,
+          "scrollWidth": 375,
+          "headerHeightBefore": 105,
+          "headerHeightAfter": 175,
+          "navLinkHeightBefore": 19.796875,
+          "navLinkHeightAfter": 44,
+          "views": [
+            "home",
+            "contact",
+            "project notes"
+          ]
+        },
+        {
+          "frameWidth": 768,
+          "language": "en",
+          "clientWidth": 753,
+          "scrollWidth": 753,
+          "headerHeightBefore": 106.796875,
+          "headerHeightAfter": 131,
+          "navLinkHeightBefore": 19.796875,
+          "navLinkHeightAfter": 44,
+          "views": [
+            "home"
+          ]
+        },
+        {
+          "frameWidth": 1440,
+          "language": "cs",
+          "clientWidth": 1425,
+          "scrollWidth": 1425,
+          "headerHeightBefore": 91,
+          "headerHeightAfter": 91,
+          "navLinkHeightBefore": 21.4375,
+          "navLinkHeightAfter": 44,
+          "views": [
+            "home"
+          ]
+        }
+      ],
+      "skipLink": {
+        "before": "main was not focused",
+        "after": "main receives focus; the next Tab reaches Read the case studies"
+      },
+      "paths": [
+        "English home → Engineering case-studies section → Windows-path case study",
+        "Case-studies section → forged-report case study, verified by keyboard activation",
+        "Czech mobile navigation → Contact, heading visible below the sticky header",
+        "Czech mobile project notes → HoubarSky section on projekty.html",
+        "Case-study header → English home → Czech home"
+      ],
+      "icons": "19 SVG arrows visible on each home page; the recorded check confirmed the arrow shape."
+    }
+  },
+  "limits": [
+    "Targeted UI review, not a complete accessibility audit or a physical Android/iOS test.",
+    "External destinations were not all rechecked, and no e-mail was sent.",
+    "No model calls, technical candidate campaigns, source-project runtime changes or new project-acceptance claims.",
+    "The local QA receipt does not prove deployment; use the existing GitHub Pages deployment run for that result."
+  ],
+  "followUps": [
+    {
+      "id": "public-advisory-website-link",
+      "checkedAt": "2026-11-17T12:53:01.424895+00:00",
+      "baseCommit": "39ccbe59bf91f025c42285bb575f2441f6efa090",
+      "destination": "https://www.kosirska-ah.cz/",
+      "destinationTitle": "Zemědělské dotační poradenství | Kosířská A + H s.r.o.",
+      "canonicalMatches": true,
+      "files": [
+        "index.html",
+        "cs.html",
+        "projects.html",
+        "projekty.html"
+      ],
+      "change": "One public advisory-website link added per page. Existing enquiry e-mail remains available. English links label Czech-language content.",
+      "static": {
+        "status": "PASS",
+        "htmlFiles": 9,
+        "localReferences": 248,
+        "findings": [],
+        "externalOrEmbeddedReferencesSkipped": 135
+      },
+      "preservation": "Compared each changed page to the base: existing link destinations, IDs and inline scripts preserved.",
+      "browser": {
+        "previewWidths": [
+          {
+            "frame": 390,
+            "client": 375,
+            "scroll": 375
+          },
+          {
+            "frame": 768,
+            "client": 753,
+            "scroll": 753
+          },
+          {
+            "frame": 1440,
+            "client": 1425,
+            "scroll": 1425
+          }
+        ],
+        "actualNavigation": "Standalone Czech project-page link opened the public introduction at the exact destination URL and expected title.",
+        "screenshot": "advisory-link-2026-11-17.jpg"
+      },
+      "methodUses": [
+        {
+          "id": "staticky-web-predani",
+          "sourceVersion": "sha256:feabb10a27c87d7c523704e6b534b21ffbabe8ec1944ad6c83a0198b67ef5d35",
+          "adaptation": "Public outbound navigation only; no form submission or source-project acceptance campaign."
+        }
+      ],
+      "limits": [
+        "No form submitted, call made or signed-in client/advisor area opened.",
+        "Preview receipt does not itself prove GitHub Pages publication."
+      ]
+    },
+    {
+      "id": "advisory-embedded-navigation",
+      "checkedAt": "2026-11-17T13:19:00.935667+00:00",
+      "baseCommit": "bb0940c3ccfe0802f4dc2c19bd644b145efc2fc6",
+      "trigger": "Owner reported that the new advisory link did not navigate in a mobile app; earlier standalone-browser success did not verify that environment.",
+      "before": {
+        "environment": "Chrome, ordinary iframe 390 CSS px wide; not the physical Android app",
+        "activation": "Focused link activated with Enter",
+        "result": "The frame reached chrome-error://chromewebdata/ and displayed www.kosirska-ah.cz refused to connect."
+      },
+      "change": "All four advisory links use a primary button, target=_blank, rel=noopener noreferrer and a screen-reader new-window hint. Destination unchanged.",
+      "after": {
+        "activation": "Actual pointer click on the Czech home-card link in the same 390 px iframe",
+        "result": "A new tab loaded https://www.kosirska-ah.cz/ with the expected service heading and title; the original portfolio frame remained available.",
+        "buttonHeight": 47.5,
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "screenshot": "advisory-window-2026-11-17.jpg"
+      },
+      "static": {
+        "status": "PASS",
+        "htmlFiles": 9,
+        "localReferences": 248,
+        "findings": []
+      },
+      "preserved": "All existing IDs and href destinations on the four changed pages.",
+      "methodUses": [
+        {
+          "id": "staticky-web-predani",
+          "adaptation": "Reproduce failed embedded activation and repeat the route after the navigation change. Earlier standalone success remains scoped to standalone browsing."
+        }
+      ],
+      "limits": [
+        "Physical Android app navigation is NOT_VERIFIED. The ordinary iframe is an additional reproduction, not proof of the screenshot environment or its exact cause.",
+        "No target-site security, permissions, client records or forms were changed.",
+        "Local QA is separate from the subsequent GitHub Pages publication."
+      ]
+    },
+    {
+      "id": "portfolio-external-windows",
+      "checkedAt": "2026-11-17T13:39:31.057965+00:00",
+      "baseCommit": "7493d4fcf500f9631c76037ba6738b45dba7e3aa",
+      "scope": "Seven current portfolio pages; outgoing HTTP(S) anchors only. Historical August page and historical lifecycle media page retained byte-for-byte.",
+      "change": {
+        "externalAnchors": 90,
+        "newTargetAttributes": 74,
+        "newScreenReaderHints": 86,
+        "newPrimaryHomeButtons": 6,
+        "policy": "target=_blank, rel includes noopener noreferrer; all destinations unchanged"
+      },
+      "countsByPage": {
+        "index.html": 14,
+        "cs.html": 14,
+        "projects.html": 20,
+        "projekty.html": 20,
+        "engineering.html": 12,
+        "case-windows-paths.html": 9,
+        "case-test-report.html": 1
+      },
+      "preservation": "Compared with baseCommit: all IDs, ordered href destinations and inline script bodies are identical on all seven pages; both historical HTML pages are byte-identical. Internal navigation, e-mail and telephone links are unchanged.",
+      "static": {
+        "status": "PASS",
+        "htmlFiles": 9,
+        "localReferences": 248,
+        "findings": [],
+        "externalOrEmbeddedReferencesSkipped": 135
+      },
+      "browser": {
+        "environment": "Chrome managed preview; actual pointer activation in a 390 CSS px iframe, with a new top-level tab observed for each representative destination. The source portfolio frame remained available.",
+        "openedDestinations": [
+          {
+            "url": "https://www.houbarsky.eu/",
+            "title": "HoubarSky — soukromý houbařský deník a plánovač výprav",
+            "heading": "Tady někde to bylo."
+          },
+          {
+            "url": "https://sirona-living-systems.tondad80.chatgpt.site/",
+            "title": "SIRONA — Návrh a péče o živé světy",
+            "heading": "Nejdřív obyvatel. Potom jeho svět."
+          },
+          {
+            "url": "https://tondad80-dev.github.io/commercial-golden-api-deploy/demo/#case=photon&view=all&lang=cs",
+            "title": "Golden | Vyzkoušet výběr partnera",
+            "heading": "Koho oslovit. A proč."
+          }
+        ],
+        "layout": [
+          {
+            "frameWidth": 390,
+            "page": "cs.html",
+            "clientWidth": 375,
+            "scrollWidth": 375
+          },
+          {
+            "frameWidth": 768,
+            "page": "projects.html",
+            "clientWidth": 753,
+            "scrollWidth": 753
+          },
+          {
+            "frameWidth": 1440,
+            "page": "index.html",
+            "clientWidth": 1425,
+            "scrollWidth": 1425
+          }
+        ],
+        "mobilePrimaryButtonHeight": 47.5,
+        "screenshot": "portfolio-external-links-2026-11-17.jpg"
+      },
+      "methodUses": [
+        {
+          "id": "staticky-web-predani",
+          "adaptation": "Extend the already reproduced embedded-navigation correction. Check all anchor contracts offline and repeat real pointer activation for three representative public destinations; keep source preservation and publication separate."
+        }
+      ],
+      "limits": [
+        "Physical Android/iOS app navigation is NOT_VERIFIED.",
+        "The 90-anchor contract check does not establish the network availability or full functionality of all external destinations.",
+        "No external target website, form, account, project runtime or acceptance status was changed.",
+        "This preview receipt does not itself prove GitHub Pages publication."
+      ]
+    },
+    {
+      "id": "czech-cases-interface-captures-advisory-example",
+      "checkedAt": "2026-11-17T14:16:00.297627+00:00",
+      "baseCommit": "9e4c6133fbd8579cf4c75df44964a1ec5fac6f41",
+      "scope": "Owner-approved presentation follow-up: two Czech technical summaries, actual public interface captures and the existing fictional advisory case. No source-project runtime or historical campaign repeated.",
+      "changes": [
+        "pripadove-studie.html summarizes the two existing English studies, retaining the 12 November and 14 October event dates, roles and limits. Contextual Czech links added to the home, project notes and English-study headers.",
+        "Two browser-captured interface images displayed on both home pages with dated captions and links to full-size images; the aquarium image inside Sirona remains labeled as an AI illustration.",
+        "modelova-predkontrola.html and its public JSON summarize the existing fixed fictional case of 13 November. Three previously known findings and the 285.034038-second assisted-handover interval are preserved; active human time and whole-service effort remain unknown."
+      ],
+      "preservation": "All existing IDs and inline script bodies preserved on the six edited HTML pages. engineering.html and both historical HTML pages are byte-identical to the base. Original English case-study body and dated project facts retained.",
+      "static": {
+        "status": "PASS",
+        "htmlFiles": 11,
+        "localReferences": 312,
+        "findings": [],
+        "externalOrEmbeddedReferencesSkipped": 138
+      },
+      "browser": {
+        "environment": "Chrome; managed local preview. CSS frame tests are not physical-device acceptance.",
+        "layout": [
+          {
+            "page": "pripadove-studie.html",
+            "frameWidth": 390,
+            "clientWidth": 375,
+            "scrollWidth": 375
+          },
+          {
+            "page": "modelova-predkontrola.html",
+            "frameWidth": 768,
+            "clientWidth": 753,
+            "scrollWidth": 753
+          },
+          {
+            "page": "cs.html#screenshots",
+            "frameWidth": 1440,
+            "clientWidth": 1425,
+            "scrollWidth": 1425
+          },
+          {
+            "page": "cs.html#screenshots",
+            "frameWidth": 390,
+            "clientWidth": 375,
+            "scrollWidth": 375
+          },
+          {
+            "page": "modelova-predkontrola.html#zjisteni",
+            "frameWidth": 390,
+            "clientWidth": 375,
+            "scrollWidth": 375
+          }
+        ],
+        "paths": [
+          "Czech home primary button → Czech summaries → full English Windows case → contextual Czech summary.",
+          "Czech-summary anchor → false-report section.",
+          "Model case → expand five fictional input documents.",
+          "Gallery pointer click → full-size HoubarSky image in a separate tab; browser decoded 620 × 900 pixels.",
+          "Model-case pointer click → JSON opens in a separate tab with SIMULACE-v1 and fictional documents."
+        ],
+        "interfaceCaptures": [
+          {
+            "file": "houbarsky-interface-2026-11-17.jpg",
+            "url": "https://www.houbarsky.eu/",
+            "route": "Akademie → Lesní škola",
+            "capture": "Clipped browser screenshot of the public learning interface; no diary or location records.",
+            "width": 620,
+            "height": 900
+          },
+          {
+            "file": "sirona-interface-2026-11-17.jpg",
+            "url": "https://sirona-living-systems.tondad80.chatgpt.site/design/?mode=aqua&species=neolamprologus-multifasciatus",
+            "capture": "Public species-selection interface; no sign-in, private record or design submission.",
+            "width": 1348,
+            "height": 926
+          }
+        ],
+        "imageLoading": "Both gallery images decoded at their recorded natural sizes.",
+        "downloadFollowUp": "Browser download-event verification timed out; final UI offers a directly opened JSON document, verified by actual activation, rather than a download claim.",
+        "screenshot": "portfolio-examples-2026-11-17.jpg"
+      },
+      "methodUses": [
+        {
+          "id": "staticky-web-predani",
+          "sourceVersion": "sha256:feabb10a27c87d7c523704e6b534b21ffbabe8ec1944ad6c83a0198b67ef5d35",
+          "adaptation": "Apply static routing checks, scoped browser interaction and dated public captures; preserve historical campaign scope and separate assisted elapsed time from human effort."
+        }
+      ],
+      "limits": [
+        "Physical Android/iOS app navigation remains unverified.",
+        "Targeted layout and path checks are not a complete accessibility or performance audit.",
+        "The fictional-case publication does not establish independent detection, active human effort, customer acceptance, current grant rules or economic benefit.",
+        "Local preview QA is separate from the subsequent GitHub Pages publication."
+      ]
+    }
+  ]
+}
