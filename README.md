@@ -4,7 +4,7 @@
 
 ProcessCore is an independent engineering project by Antonín Dospiva. Its public case studies connect each contribution to its tests and the recipient’s recorded acceptance.
 
-[Portfolio](https://tondad80-dev.github.io/processcore-quantum-intelligence/) · [Česky](https://tondad80-dev.github.io/processcore-quantum-intelligence/cs.html) · [Engineering evidence](https://tondad80-dev.github.io/processcore-quantum-intelligence/engineering.html) · [Earlier website review](public-status-2026-10-14.md)
+[Portfolio](https://tondad80-dev.github.io/) · [Česky](https://tondad80-dev.github.io/cs.html) · [Engineering evidence](https://tondad80-dev.github.io/engineering.html) · [Earlier website review](public-status-2026-10-14.md)
 
 ## Website structure — reviewed 17 November 2026
 
@@ -152,7 +152,7 @@ Antonín Dospiva (`tondad80-dev`) contributed a check to migsafe for PostgreSQL 
 For a possible collaboration, send a small Python task with sample input, the expected output and what should count as failure. If it fits the prototype, we can discuss a bounded experiment, its tests and the evidence needed to judge the result.
 
 **Antonín Dospiva — Systems Architect**  
-[LinkedIn](https://www.linkedin.com/in/antonin-dospiva/?locale=en-US) · [Repository](https://github.com/tondad80-dev/processcore-quantum-intelligence) · [Contribution guidance](CONTRIBUTING.md)
+[LinkedIn](https://www.linkedin.com/in/antonin-dospiva/?locale=en-US) · [Repository](https://github.com/tondad80-dev/tondad80-dev.github.io) · [Contribution guidance](CONTRIBUTING.md)
 
 ## License
 
