@@ -297,6 +297,9 @@ section, #contact, #top { scroll-margin-top: 110px; }
 .hero .card h2{margin-block:12px;font-size:clamp(22px,2.1vw,30px);line-height:1.24}
 .hero .card p{margin-bottom:20px;line-height:1.6;color:#c8dce9}
 #case-studies h3{margin:28px 0 10px}
+#agentest-otlp{scroll-margin-top:155px;max-width:820px}
+#agentest-otlp p+p{margin-top:14px}
+#agentest-otlp a{color:var(--cyan2);text-underline-offset:.2em}
 #archive .deeper-body section{padding-block:20px}
 #archive .deeper-body section .container{width:auto}
 #archive .deeper-body section h2{font-size:23px}
@@ -312,7 +315,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <div class="banner record-dates">
   <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-  <a href="#state">Latest contribution evidence <time datetime="2026-12-30">30 Dec 2026</time></a>
+  <a href="#state">Latest contribution evidence <time datetime="2026-12-31">31 Dec 2026</time></a>
 </div>
 
 <nav>
@@ -354,7 +357,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 <main>
 <section id="state"><div class="container">
   <h2 id="contributions-title">Verified contributions and tests</h2>
-  <p class="section-lead">Start with <a href="#agentest-revocation">access revocation</a> or <a href="#agentest-missing-role">a missing agent role</a>. Each row links to the available evidence. The last column records checks on the merged revision.</p>
+  <p class="section-lead">Start with <a href="#agentest-revocation">access revocation</a> or <a href="#agentest-missing-role">a missing agent role</a>. Each row links to the available evidence. The last column shows post-merge checks or the status of an open proposal.</p>
   <div class="table-wrap">
     <table class="contribution-log" aria-labelledby="contributions-title" role="table">
       <thead role="rowgroup">
@@ -367,6 +370,13 @@ section, #contact, #top { scroll-margin-top: 110px; }
         </tr>
       </thead>
       <tbody role="rowgroup">
+        <tr id="agentest-otlp-evidence" role="row">
+          <td role="cell"><time datetime="2026-12-31">31 Dec</time></td>
+          <th scope="row" role="rowheader"><a href="https://github.com/srpadmanabhuni/agentest/pull/1869">Agentest #1869</a> · Open</th>
+          <td role="cell">The proposed fix counts one tool call and its MCP transport once in either export order. <a href="#agentest-otlp">Read the case study</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Eight regression cases distinguish a single write from a genuine repeat. <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/53005240242">PR checks passed</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763">Awaiting a merge decision</a></td>
+        </tr>
         <tr id="agentest-verify-before-success" role="row">
           <td role="cell"><time datetime="2026-12-30">30 Dec</time></td>
           <th scope="row" role="rowheader"><a href="https://github.com/srpadmanabhuni/agentest/pull/1687">Agentest #1687</a></th>
@@ -591,7 +601,15 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <section id="case-studies"><div class="container">
   <p class="label">Case studies</p>
-  <h2>What could a passing check miss?</h2>
+  <h2>When can a check give the wrong verdict?</h2>
+  <article id="agentest-otlp" aria-labelledby="otlp-title">
+    <h3 id="otlp-title">One ticket, two records, a false duplicate alert</h3>
+    <p class="section-lead">In a test trace, the agent called <code>file_ticket</code> once. The tool call and its MCP transport had the same start time. Exporting the transport first made Agentest report a duplicate. Exporting the tool call first made the same action pass.</p>
+    <p>While <a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8250214465">reviewing #1810 after merge</a>, I added a mapping that matched no spans. T1-006 switched from <code>fail</code> to <code>pass</code>. That exposed an existing double count. The importer had classified the transport before it knew what its parent represented.</p>
+    <p>At the <a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8259917563">maintainer’s request</a>, I used AI to help prepare <a href="https://github.com/srpadmanabhuni/agentest/pull/1869">a fix and eight regression cases</a>. The proposed importer classifies all spans before linking transports to tool calls. I tested both export orders with and without the unmatched mapping. One write passed in all four combinations. Two genuine writes failed in all four.</p>
+    <p><strong>31 December 2026 · Awaiting a merge decision.</strong> The maintainer <a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763">reported that all 16 tests in the protocol span test file passed</a> against the proposed change combined with the main branch.</p>
+    <p><a href="#agentest-otlp-evidence">Review the CI evidence</a> · <a href="index.html#contact">Request a pilot</a></p>
+  </article>
   <h3>A missing role looked like permission</h3>
   <p class="section-lead">I replayed a handoff with three configurations. Permission to use the tool produced a pass. An empty permission list produced a failure. Omitting the receiving agent’s role also produced a pass. My fix changes that last verdict to <code>n/a</code>. A confirmed violation still takes precedence.</p>
   <p><a href="#agentest-missing-role">Agentest #1252 and regression tests</a></p>
@@ -771,7 +789,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </div>
     <div class="signature record-dates">
       <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-      <a href="#state">Latest contribution evidence <time datetime="2026-12-30">30 Dec 2026</time></a>
+      <a href="#state">Latest contribution evidence <time datetime="2026-12-31">31 Dec 2026</time></a>
       <a href="#evidence">Recorded demos <time datetime="2026-10-14">14 Oct 2026</time></a>
     </div>
   </div>
