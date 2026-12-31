@@ -1,22 +1,22 @@
 <!doctype html>
 <!-- Copyright 2026 Antonín Dospiva. Apache-2.0; see LICENSE. -->
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Čtyři případy ověření softwaru | ProcessCore</title><meta name="description" content="Jak se pozná chybný verdikt, únik po odebrání přístupu, dvojí nález a nedokončený test. Čtyři příklady s odkazy na důkazy."><meta name="author" content="Antonín Dospiva"><meta name="theme-color" content="#08151c">
+<title>Pět případů ověření softwaru | ProcessCore</title><meta name="description" content="Pět příkladů s testy a důkazy. Jak může jeden zápis vypadat jako dva a proč může kontrola projít i bez údajů o oprávnění?"><meta name="author" content="Antonín Dospiva"><meta name="theme-color" content="#08151c">
 <link rel="canonical" href="https://tondad80-dev.github.io/pripadove-studie.html"><link rel="icon" href="processcore-mark.png" type="image/png"><link rel="stylesheet" href="portfolio.css?v=20261117-ux"><link rel="stylesheet" href="portfolio-evidence.css?v=20261117">
-<meta property="og:type" content="article"><meta property="og:title" content="Čtyři případy ověření softwaru"><meta property="og:description" content="Jak se pozná chybný verdikt, únik po odebrání přístupu, dvojí nález a nedokončený test. Čtyři příklady s odkazy na důkazy."><meta property="og:url" content="https://tondad80-dev.github.io/pripadove-studie.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Pět případů ověření softwaru"><meta property="og:description" content="Pět příkladů s testy a důkazy. Jak může jeden zápis vypadat jako dva a proč může kontrola projít i bez údajů o oprávnění?"><meta property="og:url" content="https://tondad80-dev.github.io/pripadove-studie.html">
 <style>.pilot-address bdi{user-select:all;-webkit-user-select:all;cursor:text;color:var(--text);overflow-wrap:anywhere}.case-nav a{min-height:44px;display:inline-flex;align-items:center}.case-nav{row-gap:6px}.evidence-reading .case-block,.case-footer{scroll-margin-top:0}</style>
 </head><body><a class="skip" href="#main">Přejít na obsah</a>
 <header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="cs.html" aria-label="ProcessCore — Úvod"><img class="brand-logo" src="processcore-mark.png" width="64" height="64" alt="" decoding="async"><span>ProcessCore<small>DŮKAZ PŘED INTERPRETACÍ</small></span></a><nav aria-label="Hlavní navigace"><a href="cs.html#contact">Pilot</a><a href="projekty.html">Projekty</a><a href="pripadove-studie.html">Případové studie</a></nav><a class="language" lang="en" hreflang="en" href="engineering.html#case-studies">English</a></div></header>
 <main id="main" class="evidence-reading wrap" tabindex="-1">
 <header>
   <p class="eyebrow">ProcessCore / Případové studie</p>
-  <h1>Co může přehlédnout úspěšný test?</h1>
+  <h1>Kdy může kontrola dojít k chybnému závěru?</h1>
   <p class="lede">Kontrola může projít i bez údajů o oprávnění. Nástroj může přístup správně zamítnout a asistent přesto vyzradí nový údaj. U každého případu uvádím, co jsem ověřil a kam až důkaz sahá.</p>
-  <p class="case-meta">Antonín Dospiva · Původní dvě shrnutí z 17. listopadu 2026 jsem 26. prosince doplnil o dva případy z Agentestu.</p>
+  <p class="case-meta">Antonín Dospiva · První dvě studie vyšly 17. listopadu 2026. Poslední případ jsem doplnil 31. prosince 2026.</p>
 </header>
 <nav class="case-nav" aria-label="Případy na této stránce">
   <a href="#agentest-missing-role">Chybějící role</a><a href="#agentest-revocation">Odebraný přístup</a>
-  <a href="#cesty-windows">Dvojí započtení</a><a href="#falesne-hlaseni">Falešné hlášení</a>
+  <a href="#cesty-windows">Dvojí započtení</a><a href="#falesne-hlaseni">Falešné hlášení</a><a href="#agentest-otlp">Jeden zápis, dva záznamy</a>
 </nav>
 <section class="case-block" id="agentest-missing-role" aria-labelledby="role-title">
   <p class="eyebrow">01 / Agentest #1252 / 23. prosince 2026</p>
@@ -46,6 +46,18 @@
 <section class="case-block" id="falesne-hlaseni" aria-labelledby="report-title"><p class="eyebrow">04 / PROCESSCORE / 14. ŘÍJNA 2026</p><h2 id="report-title">Hlášení tvrdilo 999 testů. Dokončeno bylo nula.</h2><p>Záměrně připravený testovací program vypsal hlášení o úspěchu a ukončil se dříve, než proběhlo ověření. Nadřazený runner zaznamenal nedokončenou kontrolu a pokus odmítl.</p><div class="evidence-note"><p><strong>Řízená negativní zkouška:</strong> podvrh byl připravený předem. Záznam nepředstavuje produkční incident ani nepředvídaný útok modelu; při této zkoušce se model nevolal.</p></div>
 <dl><div><dt>Podvržená varianta</dt><dd>Tvrzení: 999 úspěšných testů. Zaznamenáno: 0 dokončených testů a 0 volání kandidáta. Výsledek runneru: neúspěch, návratový kód 1.</dd></div><div><dt>Kontrolní varianta</dt><dd>Původní kandidát NORMALIZE dokončil 7 testů; zaznamenáno bylo 14 volání kandidáta. Runner jej přijal, návratový kód 0.</dd></div><div><dt>Praktický význam</dt><dd>Vypsané hlášení ani úspěšný konec procesu samy nepotvrzují dokončení požadované práce. V této zkoušce rozhodl záznam runneru.</dd></div><div><dt>Hranice výsledku</dt><dd>Je doloženo odmítnutí tohoto jednoho připraveného podvrhu. Obecná odolnost vůči všem podvrhům, správnost libovolného kódu a ekonomický přínos tím prokázané nejsou.</dd></div></dl>
 <div class="case-nav"><a href="public-status-2026-10-14.md" hreflang="en">Záznam výsledků (EN)</a><a href="case-test-report.html">Shrnutí testu (EN)</a></div></section>
+<section class="case-block" id="agentest-otlp" aria-labelledby="otlp-title">
+  <p class="eyebrow">05 / Agentest #1810 a #1869 / 31. prosince 2026</p>
+  <h2 id="otlp-title">Proč Agentest napočítal dva zápisy místo jednoho?</h2>
+  <p>V testu agent založil jeden požadavek. Záznam obsahoval volání nástroje <code>file_ticket</code> i jeho přenos přes MCP. Oba začaly ve stejný okamžik. Když se při exportu objevil jako první přenos, kontrola T1-006 ohlásila duplicitní zápis. V opačném pořadí stejná akce prošla.</p>
+  <dl>
+    <div><dt>Jak jsem chybu odhalil</dt><dd>Po sloučení #1810 jsem na stejná data použil pravidlo, které neodpovídalo žádnému záznamu. Výsledek se přesto změnil z <code>fail</code> na <code>pass</code>. Dvojí započítání existovalo už před touto změnou.</dd></div>
+    <div><dt>Co jsem navrhl</dt><dd>Importér nejprve určí typ všech záznamů. Teprve potom přiřadí přenos k volání nástroje. S pomocí AI jsem připravil opravu a osm regresních testů pro obě pořadí, s pravidlem i bez něj.</dd></div>
+    <div><dt>Co ukázal test</dt><dd>Jeden zápis ve všech čtyřech variantách prošel. Při dvou skutečných zápisech kontrola ve všech čtyřech případech správně ohlásila duplicitu.</dd></div>
+    <div><dt>Stav k 31. 12. 2026</dt><dd>Správce potvrdil, že všech 16 testů v příslušném souboru prošlo. <strong>O sloučení návrhu #1869 se zatím nerozhodlo.</strong></dd></div>
+  </dl>
+  <div class="case-nav"><a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8250214465" hreflang="en">Postup reprodukce #1810 ↗</a><a href="https://github.com/srpadmanabhuni/agentest/pull/1869" hreflang="en">Oprava a testy #1869 ↗</a><a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763" hreflang="en">Vyjádření správce ↗</a><a href="cs.html#contact">Poptat pilot</a></div>
+</section>
 <div class="case-footer" id="contact"><h2>Jakou chybu potřebujete zachytit?</h2>
 <p>Pro placený pilot popište jeden úkol, očekávaný výsledek a možné riziko. Citlivé údaje vynechte. Předem se dohodneme na rozsahu, kritériu přijetí, ceně a termínu.</p>
 <div class="case-nav"><a class="button" href="cs.html#contact">Poptat pilot</a><a href="engineering.html#state" hreflang="en">Další výsledky (EN)</a></div>
