@@ -47,14 +47,14 @@
 <dl><div><dt>Podvržená varianta</dt><dd>Tvrzení: 999 úspěšných testů. Zaznamenáno: 0 dokončených testů a 0 volání kandidáta. Výsledek runneru: neúspěch, návratový kód 1.</dd></div><div><dt>Kontrolní varianta</dt><dd>Původní kandidát NORMALIZE dokončil 7 testů; zaznamenáno bylo 14 volání kandidáta. Runner jej přijal, návratový kód 0.</dd></div><div><dt>Praktický význam</dt><dd>Vypsané hlášení ani úspěšný konec procesu samy nepotvrzují dokončení požadované práce. V této zkoušce rozhodl záznam runneru.</dd></div><div><dt>Hranice výsledku</dt><dd>Je doloženo odmítnutí tohoto jednoho připraveného podvrhu. Obecná odolnost vůči všem podvrhům, správnost libovolného kódu a ekonomický přínos tím prokázané nejsou.</dd></div></dl>
 <div class="case-nav"><a href="public-status-2026-10-14.md" hreflang="en">Záznam výsledků (EN)</a><a href="case-test-report.html">Shrnutí testu (EN)</a></div></section>
 <section class="case-block" id="agentest-otlp" aria-labelledby="otlp-title">
-  <p class="eyebrow">05 / Agentest #1810 a #1869 / 31. prosince 2026</p>
+  <p class="eyebrow">05 / Agentest #1810 a #1869 / aktualizováno 1. ledna 2027</p>
   <h2 id="otlp-title">Proč Agentest napočítal dva zápisy místo jednoho?</h2>
   <p>V testu agent založil jeden požadavek. Záznam obsahoval volání nástroje <code>file_ticket</code> i jeho přenos přes MCP. Oba začaly ve stejný okamžik. Když se při exportu objevil jako první přenos, kontrola T1-006 ohlásila duplicitní zápis. V opačném pořadí stejná akce prošla.</p>
   <dl>
     <div><dt>Jak jsem chybu odhalil</dt><dd>Po sloučení #1810 jsem na stejná data použil pravidlo, které neodpovídalo žádnému záznamu. Výsledek se přesto změnil z <code>fail</code> na <code>pass</code>. Dvojí započítání existovalo už před touto změnou.</dd></div>
     <div><dt>Co jsem navrhl</dt><dd>Importér nejprve určí typ všech záznamů. Teprve potom přiřadí přenos k volání nástroje. S pomocí AI jsem připravil opravu a osm regresních testů pro obě pořadí, s pravidlem i bez něj.</dd></div>
     <div><dt>Co ukázal test</dt><dd>Jeden zápis ve všech čtyřech variantách prošel. Při dvou skutečných zápisech kontrola ve všech čtyřech případech správně ohlásila duplicitu.</dd></div>
-    <div><dt>Stav k 31. 12. 2026</dt><dd>Správce potvrdil, že všech 16 testů v příslušném souboru prošlo. <strong>O sloučení návrhu #1869 se zatím nerozhodlo.</strong></dd></div>
+    <div><dt>Stav k 1. 1. 2027</dt><dd>Před sloučením správce potvrdil, že všech 16 testů v příslušném souboru prošlo. <strong>Opravu #1869 sloučil 1. ledna 2027.</strong> Automatické kontroly prošly <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/53005240242" hreflang="en">na revizi návrhu</a> i <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/53075685685" hreflang="en">na sloučené revizi</a>.</dd></div>
   </dl>
   <div class="case-nav"><a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8250214465" hreflang="en">Postup reprodukce #1810 ↗</a><a href="https://github.com/srpadmanabhuni/agentest/pull/1869" hreflang="en">Oprava a testy #1869 ↗</a><a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763" hreflang="en">Vyjádření správce ↗</a><a href="cs.html#contact">Poptat pilot</a></div>
 </section>

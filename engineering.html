@@ -315,7 +315,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
 
 <div class="banner record-dates">
   <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-  <a href="#state">Latest contribution evidence <time datetime="2026-12-31">31 Dec 2026</time></a>
+  <a href="#state">Latest contribution evidence <time datetime="2027-01-01">1 Jan 2027</time></a>
 </div>
 
 <nav>
@@ -371,11 +371,11 @@ section, #contact, #top { scroll-margin-top: 110px; }
       </thead>
       <tbody role="rowgroup">
         <tr id="agentest-otlp-evidence" role="row">
-          <td role="cell"><time datetime="2026-12-31">31 Dec</time></td>
-          <th scope="row" role="rowheader"><a href="https://github.com/srpadmanabhuni/agentest/pull/1869">Agentest #1869</a> · Open</th>
-          <td role="cell">The proposed fix counts one tool call and its MCP transport once in either export order. <a href="#agentest-otlp">Read the case study</a>.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Eight regression cases distinguish a single write from a genuine repeat. <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/53005240242">PR checks passed</a>.</td>
-          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763">Awaiting a merge decision</a></td>
+          <td role="cell"><time datetime="2027-01-01">1 Jan 2027</time></td>
+          <th scope="row" role="rowheader"><a href="https://github.com/srpadmanabhuni/agentest/pull/1869">Agentest #1869</a> · Merged</th>
+          <td role="cell">The fix counts one tool call and its MCP transport once in either export order. <a href="#agentest-otlp">Read the case study</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Verification scope</span>Eight regression cases distinguish a single write from a genuine repeat. <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/53005240242">Pre-merge CI passed</a>.</td>
+          <td role="cell"><span class="evidence-label" aria-hidden="true">Post-merge CI</span><a class="ci-passed" href="https://github.com/srpadmanabhuni/agentest/actions/runs/53075685685">Passed</a></td>
         </tr>
         <tr id="agentest-verify-before-success" role="row">
           <td role="cell"><time datetime="2026-12-30">30 Dec</time></td>
@@ -606,8 +606,8 @@ section, #contact, #top { scroll-margin-top: 110px; }
     <h3 id="otlp-title">One ticket, two records, a false duplicate alert</h3>
     <p class="section-lead">In a test trace, the agent called <code>file_ticket</code> once. The tool call and its MCP transport had the same start time. Exporting the transport first made Agentest report a duplicate. Exporting the tool call first made the same action pass.</p>
     <p>While <a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8250214465">reviewing #1810 after merge</a>, I added a mapping that matched no spans. T1-006 switched from <code>fail</code> to <code>pass</code>. That exposed an existing double count. The importer had classified the transport before it knew what its parent represented.</p>
-    <p>At the <a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8259917563">maintainer’s request</a>, I used AI to help prepare <a href="https://github.com/srpadmanabhuni/agentest/pull/1869">a fix and eight regression cases</a>. The proposed importer classifies all spans before linking transports to tool calls. I tested both export orders with and without the unmatched mapping. One write passed in all four combinations. Two genuine writes failed in all four.</p>
-    <p><strong>31 December 2026 · Awaiting a merge decision.</strong> The maintainer <a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763">reported that all 16 tests in the protocol span test file passed</a> against the proposed change combined with the main branch.</p>
+    <p>At the <a href="https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8259917563">maintainer’s request</a>, I used AI to help prepare <a href="https://github.com/srpadmanabhuni/agentest/pull/1869">a fix and eight regression cases</a>. The updated importer classifies all spans before linking transports to tool calls. I tested both export orders with and without the unmatched mapping. One write passed in all four combinations. Two genuine writes failed in all four.</p>
+    <p><strong>1 January 2027 · The maintainer merged the fix.</strong> The maintainer <a href="https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763">reported that all 16 tests in the protocol span test file passed</a> before merge. <a href="https://github.com/srpadmanabhuni/agentest/actions/runs/53075685685">CI also passed on the merged revision</a>.</p>
     <p><a href="#agentest-otlp-evidence">Review the CI evidence</a> · <a href="index.html#contact">Request a pilot</a></p>
   </article>
   <h3>A missing role looked like permission</h3>
@@ -789,7 +789,7 @@ section, #contact, #top { scroll-margin-top: 110px; }
     </div>
     <div class="signature record-dates">
       <span>Scoped 1.0.12 acceptance reconciled <time datetime="2026-11-17">17 Nov 2026</time></span>
-      <a href="#state">Latest contribution evidence <time datetime="2026-12-31">31 Dec 2026</time></a>
+      <a href="#state">Latest contribution evidence <time datetime="2027-01-01">1 Jan 2027</time></a>
       <a href="#evidence">Recorded demos <time datetime="2026-10-14">14 Oct 2026</time></a>
     </div>
   </div>
